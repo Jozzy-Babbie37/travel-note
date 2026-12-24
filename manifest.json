@@ -1,0 +1,11 @@
+{
+  "name": "TRAVEL NOTE｜2027北海道與東京",
+  "short_name": "TRAVEL NOTE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#687c69",
+  "lang": "zh-Hant",
+  "icons": []
+}
