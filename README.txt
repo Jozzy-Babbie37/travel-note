@@ -1,13 +1,7 @@
-TRAVEL NOTE｜入門版
-1. 先在 GitHub 建立一個 Public repository，名稱建議 travel-note。
-2. 將本資料夾內所有檔案上傳到 repository 根目錄（不要連同外層資料夾一起上傳）。
-3. Repository → Settings → Pages → Build and deployment，Source 選 Deploy from a branch。
-4. Branch 選 main，資料夾選 /(root)，按 Save。
-5. 等待約數分鐘，GitHub Pages 會提供網址。
-6. iPhone 用 Safari 開啟網址 → 分享 → 加入主畫面。首次請保持連網，讓離線檔案快取完成。
-7. 更新時由管理者修改 data.json 並發布；友人重新連網開啟後檢查更新。
-
-注意：
-- 本版本是靜態PWA示範，尚未加入正式地圖底圖、餐廳資料與訂房附件。
-- 不要把訂房PIN、護照資料、付款資訊或未遮蔽的訂單放在公開repository。
-- 更新程式時若修改快取檔案，請同步調整 sw.js 的 CACHE 名稱，例如 travel-note-v2。
+TRAVEL NOTE v1.1｜公開安全版
+本版本移除實際旅行日期、每日日曆日期、精確航班起降時間及入住日期，改以 Day 1–Day 5 呈現。
+公開網站只放一般旅行攻略及公開景點資訊。
+絕對不要上傳：訂房 PIN、完整訂單、訂單編號、護照／身分證、付款資料、私人電話／Email、可識別同行者的個資。
+景點平日／週末營業時間、票價、休館日與預約規則，必須以官方最新公告核實後再填入。
+發布更新時，請同步更新 data.json 的 version、updated，並在 sw.js 更換 CACHE 名稱。
+注意：GitHub Pages 是公開網站。不要把網址保密當成存取控制。已下載到裝置的離線資料仍可能被裝置使用者讀取。
