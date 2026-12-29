@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "updated": "2026-12-24",
+  "version": "1.3",
+  "updated": "2026-12-29",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
     {
@@ -496,6 +496,7 @@
     "takinoNavitime": "https://transfer.navitime.biz/chuo-bus/pc/diagram/BusDiagram?course=0005600621&date=2026-12-23&orvCode=00301384&stopNo=1",
     "mercureShuttle": "https://docs.google.com/presentation/d/1yjXuoqyWZZKoxoYgEKBMha-UrzCm-fvjZJ_GjrEjwaA/htmlpresent",
     "mercureAccess": "https://www.mercure-tokyo-haneda-airport.com/en/access/",
-    "mercureShuttleNote": "飯店官方網站提供免費機場接駁巴士時刻表；班車不可預約，可能滿座。此行程搭乘前請再次確認接駁時刻及羽田航廈停靠點。"
+    "mercureShuttleNote": "飯店官方網站提供免費機場接駁巴士時刻表；班車不可預約，可能滿座。此行程搭乘前請再次確認接駁時刻及羽田航廈停靠點。",
+    "displayNote": "此為週末／假日參考班次。請於出發前以官方公告核對；若當日班表異動，以現場及官方資訊為準。"
   }
 }
