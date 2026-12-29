@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "updated": "2026-12-29",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
@@ -308,48 +308,14 @@
       "address": "4-10-30 Takanawa, Minato City, Tokyo, Japan",
       "lat": 35.6285,
       "lng": 139.7387,
-      "note": "品川站高輪口步行約2分鐘；營業時間與表演場次依官方公告。",
-      "hours": "依官方當日營業時間及表演場次",
-      "price": "依官方票價及日期",
-      "weekdayWeekend": "週末及假日可能較繁忙；表演場次依日期",
-      "reservation": "門票與活動依官方公告",
-      "family": "室內水族館；留意表演時間及人潮",
+      "note": "",
+      "hours": "水族館最後入場：19:00",
+      "price": "",
+      "weekdayWeekend": "",
+      "reservation": "",
+      "family": "",
       "favorite": true,
       "id": "aqua",
-      "weeklyHours": {
-        "label": "官方已公布 2027/1/12–1/22 時段",
-        "days": [
-          [
-            "週一",
-            "10:00–20:00"
-          ],
-          [
-            "週二",
-            "10:00–20:00"
-          ],
-          [
-            "週三",
-            "10:00–20:00"
-          ],
-          [
-            "週四",
-            "10:00–20:00"
-          ],
-          [
-            "週五",
-            "10:00–20:00"
-          ],
-          [
-            "週六",
-            "10:00–20:00"
-          ],
-          [
-            "週日",
-            "10:00–20:00"
-          ]
-        ],
-        "note": "水族館最後入場19:00；此時段涵蓋你的Day 4（1/18）。2027/2/1後時間尚未公布。"
-      },
       "hoursSource": "https://www.aqua-park.jp/aqua/info/"
     },
     {
@@ -830,6 +796,340 @@
       "imageAlt": "",
       "mainFood": "美食廣場含日式料理、拉麵、烏龍麵、咖哩、披薩及義大利麵等多種櫃位；官方菜單依櫃位更新。",
       "imageNote": "官方餐飲頁面可查看櫃位及菜單；部分菜單另有PDF"
+    },
+    {
+      "id": "sapporo-yayoiken",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "彌生軒 Yayoiken 札幌站南口店",
+      "area": "札幌站南口／步行約5分鐘",
+      "category": [
+        "日式定食",
+        "平價家庭餐"
+      ],
+      "address": "1 Chome-1 Kita 3 Jonishi, Chuo Ward, Sapporo, Hokkaido 001-0000, Japan",
+      "walk": "札幌站南口步行約5分鐘",
+      "hours": "每日10:00–23:00",
+      "price": "約¥1,000–¥2,000／人",
+      "mainFood": "日式定食、烤魚、炸雞及豬肉料理；熟悉的連鎖定食選擇。",
+      "note": "家庭用餐方便；有兒童菜單資訊。",
+      "source": "https://store.yayoiken.com/b/yayoiken/info/1754/"
+    },
+    {
+      "id": "sapporo-ootoya",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "大戶屋 OOTOYA 日生札幌大樓店",
+      "area": "札幌站／Chi-Ka-Ho地下通道",
+      "category": [
+        "日式定食",
+        "家庭餐"
+      ],
+      "address": "B1F, Nissei Sapporo Building, 4-1-1 Kita 3-Jo Nishi, Chuo-Ku, Sapporo, Hokkaido 060-0003, Japan",
+      "walk": "札幌站步行約4–6分鐘；地下通道可達",
+      "hours": "每日10:00–22:00（最後點餐約21:30）",
+      "price": "約¥1,000–¥2,000／人",
+      "mainFood": "日式家常定食、烤魚、炸雞、豬排及蔬菜配菜。",
+      "note": "大樓資訊列為禁菸並歡迎兒童；雨雪天可利用地下通道。",
+      "source": "https://www.nissei-sapporo.com/"
+    },
+    {
+      "id": "sapporo-hanamaru",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "根室花まる Nemuro Hanamaru JR Tower Stellar Place店",
+      "area": "札幌站直結／Stellar Place 6F",
+      "category": [
+        "迴轉壽司",
+        "北海道海鮮"
+      ],
+      "address": "Stellar Place Center 6F, Kita 5 Jonishi 2 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站直結",
+      "hours": "每日11:00–22:00（最後點餐約21:30；依設施公告）",
+      "price": "約¥2,000–¥3,000／人",
+      "mainFood": "北海道新鮮魚貨、季節握壽司及海鮮品項。",
+      "note": "親子可用餐；人氣高，現場取號候位，尖峰可能等候較久。",
+      "source": "https://www.sushi-hanamaru.com/"
+    },
+    {
+      "id": "sapporo-kura",
+      "section": "札幌車站／三井花園飯店周邊｜搭地鐵延伸選項",
+      "name": "くら寿司 Kura Sushi LaSora札幌店",
+      "area": "東札幌／LaSora Sapporo B Town 2F",
+      "category": [
+        "迴轉壽司",
+        "親子連鎖餐廳"
+      ],
+      "address": "B Town 2F, LaSora Sapporo, 1-1-1 Higashisapporo 3 Jo, Shiroishi Ward, Sapporo, Hokkaido, Japan",
+      "walk": "非札幌站步行圈；搭地鐵東西線至東札幌站再步行",
+      "hours": "週一至週五11:00–23:00；週末10:20–23:00（依分店公告）",
+      "price": "依盤色及菜單；平價連鎖迴轉壽司",
+      "mainFood": "熟悉的迴轉壽司、炸物、麵食及甜點。",
+      "note": "札幌市內有分店，但不在飯店步行範圍；安排東札幌一帶行程時再前往。",
+      "source": "https://www.kurasushi.co.jp/"
+    },
+    {
+      "id": "sapporo-tamura",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "YAKINIKU BAR TAMURA 赤れんがTerrace店",
+      "area": "札幌站／赤れんがTerrace 3F",
+      "category": [
+        "燒肉",
+        "北海道和牛"
+      ],
+      "address": "3F, Sapporo Mitsui JP Building, 4-1 Kita 2 Jonishi, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站地下通道可達",
+      "hours": "午餐11:00–14:30；晚餐17:00–22:00",
+      "price": "中高價位；晚餐較高",
+      "mainFood": "北海道和牛燒肉、牛舌及多人分享套餐。",
+      "note": "保留為燒烤首選之一；兒童可入店，較適合想吃一頓正式燒肉時。",
+      "source": "https://www.akarengaterrace.jp/"
+    },
+    {
+      "id": "sapporo-ippin",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "十勝豚丼いっぴん Tokachi Butadon Ippin Stellar Place店",
+      "area": "札幌站直結／Stellar Place CENTER 6F",
+      "category": [
+        "十勝豚丼",
+        "日式定食"
+      ],
+      "address": "Stellar Place Center 6F, Kita 5 Jonishi 3 Chome, Chuo Ward, Sapporo, Hokkaido 060-0005, Japan",
+      "walk": "札幌站直結",
+      "hours": "每日11:00–22:00",
+      "price": "約¥1,000–¥2,000／人",
+      "mainFood": "十勝風炭烤豬肉丼，另有湯品及配菜。",
+      "note": "菜色單純、出餐直接，適合想吃肉類丼飯的家庭。"
+    },
+    {
+      "id": "sapporo-en-udon",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "だし茶漬け＋肉うどん えん 日本生命札幌大樓店",
+      "area": "札幌站／Chi-Ka-Ho地下通道",
+      "category": [
+        "烏龍麵",
+        "茶泡飯"
+      ],
+      "address": "B1F, Nippon Life Sapporo Building, 4-1-1 Kita 3 Jonishi, Chuo Ward, Sapporo, Hokkaido 060-0003, Japan",
+      "walk": "札幌站步行約4分鐘；地下通道直結",
+      "hours": "平日10:00–23:00；週末及假日10:00–22:00",
+      "price": "約¥1,000／人起",
+      "mainFood": "高湯茶泡飯、肉烏龍麵及日式簡餐。",
+      "note": "店家資訊列為兒童可入店；座位以吧台為主，較適合簡單快速用餐。",
+      "source": "https://byo.co.jp/dashichazuke-en/"
+    },
+    {
+      "id": "sapporo-fudo",
+      "section": "札幌車站周邊｜成人燒肉備選（不適合帶孩子）",
+      "name": "ホルモン酒場風土 札幌站前店",
+      "area": "札幌站前／札幌TR大樓2F",
+      "category": [
+        "成吉思汗烤羊肉",
+        "內臟燒肉"
+      ],
+      "address": "2F, Sapporo TR Building, 2 Chome Kita 4 Jonishi, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站步行約數分鐘",
+      "hours": "平日16:00–23:30；週末13:00–23:30",
+      "price": "平價至中價位",
+      "mainFood": "鹽味成吉思汗、內臟燒肉及牛舌。",
+      "note": "雖保留原先推薦，但店家資訊列有未滿20歲不得入店及吸菸規定，請勿帶孩子前往；僅列成人備選。"
+    },
+    {
+      "id": "sapporo-kineya",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "杵屋 Kineya 札幌APIA店",
+      "area": "札幌站地下街APIA",
+      "category": [
+        "烏龍麵",
+        "蕎麥麵"
+      ],
+      "address": "APIA B1F, Kita 5 Jonishi 4 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站地下街直結",
+      "hours": "每日11:00–21:30（最後點餐約21:00）",
+      "price": "約¥1,000–¥2,000／人",
+      "mainFood": "烏龍麵、蕎麥麵、天婦羅及丼飯套餐。",
+      "note": "兒童可入店；下雪天不必走到地面。",
+      "source": "https://www.gourmet-kineya.co.jp/"
+    },
+    {
+      "id": "sapporo-yagumo",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "天ぷらとそば 八雲 Yagumo Stellar Place店",
+      "area": "札幌站直結／Stellar Place 6F",
+      "category": [
+        "蕎麥麵",
+        "天婦羅"
+      ],
+      "address": "Stellar Place 6F, Kita 5 Jonishi 4 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站直結",
+      "hours": "每日11:00–22:00",
+      "price": "約¥1,000–¥2,000／人",
+      "mainFood": "蕎麥麵、天婦羅及日式套餐。",
+      "note": "適合想吃清爽麵食或天婦羅的家庭。"
+    },
+    {
+      "id": "sapporo-minoru",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "みのるダイニング Minoru Dining",
+      "area": "札幌站直結／Stellar Place CENTER 6F",
+      "category": [
+        "日式洋食",
+        "咖啡餐廳"
+      ],
+      "address": "Stellar Place Center 6F, Kita 5 Jonishi 3 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站直結",
+      "hours": "每日11:00–22:00",
+      "price": "中價位",
+      "mainFood": "使用北海道食材的定食、洋食及甜點。",
+      "note": "適合正餐或用餐後休息；餐點內容依季節調整。"
+    },
+    {
+      "id": "sapporo-yutori",
+      "section": "札幌車站／三井花園飯店周邊｜親子餐廳",
+      "name": "ゆとりの空間 Yutori no Kukan 大丸札幌店",
+      "area": "札幌站直結／大丸札幌店5F",
+      "category": [
+        "家庭餐廳",
+        "咖啡／甜點"
+      ],
+      "address": "Daimaru Sapporo 5F, Kita 5 Jonishi 4 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站直結",
+      "hours": "每日10:00–20:00",
+      "price": "中價位",
+      "mainFood": "家常風格套餐、季節甜點及飲品。",
+      "note": "有兒童餐、嬰兒椅及推車友善資訊，適合想坐下來慢慢吃的家庭。"
+    },
+    {
+      "id": "sapporo-shiki-hanamaru",
+      "section": "札幌車站周邊｜海鮮／爐端燒加選",
+      "name": "寿司と炉端焼 四季花まる 北口店",
+      "area": "札幌站北口／NCO札幌B1F",
+      "category": [
+        "壽司",
+        "爐端燒",
+        "海鮮"
+      ],
+      "address": "B1F, NCO Sapporo, 1-2-6 Kita 7 Jonishi, Kita Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站北口步行約2分鐘；地鐵出口直結",
+      "hours": "平日午餐11:00–15:00、晚餐17:00起；週末時段不同",
+      "price": "午餐約¥1,000–¥2,000；晚餐較高",
+      "mainFood": "花丸壽司、炭火爐端燒、干物及海鮮小菜。",
+      "note": "最接近「壽司＋濱燒／爐端燒」的選擇；店家資訊列有兒童可入店、兒童餐及可預約座位。",
+      "source": "https://www.sushi-hanamaru.com/store/details/s14.html?p=b#store"
+    },
+    {
+      "id": "sapporo-umihe",
+      "section": "札幌車站周邊｜海鮮居酒屋加選",
+      "name": "海へ ASTY店",
+      "area": "札幌站／Asty 45 1F",
+      "category": [
+        "海鮮料理",
+        "日式料理"
+      ],
+      "address": "1F, Asty 45, 5 Chome Kita 4 Jonishi, Chuo Ward, Sapporo, Hokkaido, Japan",
+      "walk": "札幌站地下通道可達",
+      "hours": "平日約16:00起；週末有午餐時段，晚間營業至深夜",
+      "price": "中價位",
+      "mainFood": "北海道海鮮、刺身、烤物及其他日式料理。",
+      "note": "海鮮居酒屋型態，適合大人想吃海鮮、孩子也需要其他熟食選項時；入店前確認座位及當日營業時間。"
+    },
+    {
+      "id": "shiroi-entrepot",
+      "section": "白色戀人公園周邊｜正餐與甜點休息",
+      "name": "カレーレストラン あんとるぽー ENTREPOT",
+      "area": "白色戀人公園免費區",
+      "category": [
+        "咖哩",
+        "親子餐"
+      ],
+      "address": "2 Chome-11-36 Miyanosawa 2 Jo, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan",
+      "walk": "園區內",
+      "hours": "11:00–15:00（最後點餐14:30）",
+      "price": "約¥1,200–¥1,800；兒童餐約¥700",
+      "mainFood": "湯咖哩、雞肉咖哩、牛筋咖哩及兒童餐。",
+      "note": "適合安排公園行程中的正餐；不接受座位預約。",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/entrepot/"
+    },
+    {
+      "id": "shiroi-butlers",
+      "section": "白色戀人公園周邊｜正餐與甜點休息",
+      "name": "カフェ・バトラーズワーフ Cafe BUTLERS WHARF",
+      "area": "白色戀人公園免費區／Tudor House",
+      "category": [
+        "咖啡廳",
+        "甜點",
+        "輕食"
+      ],
+      "address": "2 Chome-11-36 Miyanosawa 2 Jo, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan",
+      "walk": "園區內",
+      "hours": "10:00–18:30（餐點最後點餐17:00；飲品18:00）",
+      "price": "約¥500–¥1,500",
+      "mainFood": "白色戀人霜淇淋、巧克力飲品、義大利麵及輕食；有兒童餐。",
+      "note": "非常適合逛園區途中坐下來休息、補充體力；位於免費區。",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/"
+    },
+    {
+      "id": "shiroi-oxford",
+      "section": "白色戀人公園周邊｜正餐與甜點休息",
+      "name": "チョコレートラウンジ・オックスフォード Chocolate Lounge OXFORD",
+      "area": "白色戀人公園付費區",
+      "category": [
+        "甜點咖啡廳",
+        "巧克力"
+      ],
+      "address": "2 Chome-11-36 Miyanosawa 2 Jo, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan",
+      "walk": "園區內；位於付費區",
+      "hours": "10:00–17:30（最後點餐17:00）",
+      "price": "約¥1,200–¥3,700",
+      "mainFood": "白色戀人聖代、巧克力飲品、鬆餅及蛋糕甜點。",
+      "note": "最推薦的坐下來休息甜點店之一；進入所在區域可能需購買付費區門票。",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/lounge/"
+    },
+    {
+      "id": "shiroi-fireburg",
+      "section": "白色戀人公園周邊｜公園外用餐",
+      "name": "ファイヤーバーグ FireBurg 宮之澤店",
+      "area": "宮之澤站／白色戀人公園對面一帶",
+      "category": [
+        "漢堡排",
+        "家庭餐廳"
+      ],
+      "address": "2 Chome-3-1 Miyanosawa 1 Jo, Nishi Ward, Sapporo, Hokkaido 063-0051, Japan",
+      "walk": "公園外步行可達，靠近宮之澤站",
+      "hours": "每日11:00–21:00",
+      "price": "約¥1,000–¥2,000",
+      "mainFood": "鐵板漢堡排、炸雞及咖哩套餐。",
+      "note": "公園外較完整的正餐選擇，適合想吃熱食套餐的家庭。"
+    },
+    {
+      "id": "shiroi-ichimaru",
+      "section": "白色戀人公園周邊｜公園外用餐",
+      "name": "らーめん四代目いちまる Ichimaru",
+      "area": "宮之澤／西町南",
+      "category": [
+        "拉麵",
+        "日式麵食"
+      ],
+      "address": "21 Chome-1-20 Nishimachiminami, Nishi Ward, Sapporo, Hokkaido 063-0062, Japan",
+      "walk": "公園外；建議搭車或步行前先確認路線",
+      "hours": "午餐11:00–15:45；晚餐17:00–23:45（週末時段不同）",
+      "price": "約¥1,000–¥2,000",
+      "mainFood": "札幌味噌拉麵及叉燒拉麵。",
+      "note": "想吃札幌風味拉麵時可選；距離公園不如園內咖啡店方便。"
+    },
+    {
+      "id": "shiroi-route148",
+      "section": "白色戀人公園周邊｜甜點延伸選項",
+      "name": "Route148（ルートイシヤ）西の町いこいの駅",
+      "area": "宮之澤站周邊",
+      "category": [
+        "甜點",
+        "咖啡",
+        "冰淇淋"
+      ],
+      "address": "1 Chome-4-3 Miyanosawa 1 Jo, Nishi Ward, Sapporo, Hokkaido 063-0051, Japan",
+      "walk": "公園外、宮之澤站周邊；可作前後順遊",
+      "hours": "每日10:00–17:00",
+      "price": "依甜點及飲品品項",
+      "mainFood": "ISHIYA相關甜點、冰淇淋及咖啡飲品。",
+      "note": "適合離開公園後再補一份甜點；位置靠近宮之澤站，不在公園園區內。"
     }
   ],
   "travelNotes": [
@@ -973,9 +1273,10 @@
     "note": "地圖以站點、景點及餐廳位置作為離線資料；在線時顯示底圖。路線採站序與地理示意，若無可靠官方軌道／道路線形資料，不標示為精確軌跡。"
   },
   "diningPending": [
-    "札幌市青少年科學館／新札幌站周邊：下一輪補上實際店家與平假日營業資訊。",
-    "瀧野公園中央口周邊：園區範圍大，先列園區內餐飲候選，需再確認冬季開放區域及步行距離。",
-    "素食需求：目前推薦資料尚未確認嚴格全素／蛋奶素條件，請勿僅依餐廳類型推定。"
+    "札幌站周邊清單分為步行可達、車站商場內及需搭地鐵延伸選項；Kura Sushi LaSora店不在飯店步行圈。",
+    "ホルモン酒場風土店家資訊列有未滿20歲不得入店及吸菸規定，已獨立標示為成人備選，勿帶孩子前往。",
+    "白色戀人公園內餐飲包含免費區與付費區；Chocolate Lounge OXFORD位於付費區，其他甜點／餐飲依園區標示。",
+    "素食需求尚未逐店確認，請勿僅依餐廳類型推定。"
   ],
   "iosInstall": "iPhone 請使用 Safari 開啟 GitHub Pages 網址，點分享按鈕，再選加入主畫面；若有「以網頁 App 開啟」選項請開啟，最後點加入。"
 }
