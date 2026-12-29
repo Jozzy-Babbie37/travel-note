@@ -1,27 +1,27 @@
-TRAVEL NOTE v1.4｜旅行資訊基本配備＋地圖收藏＋基本離線
-本版定位：先提供一套可用的旅行APP基本架構，之後可依使用者偏好調整。
+TRAVEL NOTE v1.5｜iPhone安裝＋餐廳圖片＋景點一週營業時間
 
-新增內容
-1. 地圖標記：★ 景點、☕ 餐飲、🏨 住宿、🚉 車站。點選線上地圖標記可看簡介、地址及導航連結。
-2. 景點／餐廳收藏：可按「收藏」，收藏狀態保存在該裝置的瀏覽器 localStorage，不會回傳 GitHub；「只看收藏」可在地圖篩選。
-3. 餐廳頁：先加入已辨識的餐飲候選；AOAO館內シロクマベーカリー＆、瀧野公園內餐飲候選、品川Tsubame Grill、品川王子飯店美食廣場。餐廳營業時間及菜單可能變動，出發前請確認。
-4. 景點頁：補上開放時間、票價、平日／週末差異、預約及親子提醒欄位；未知資訊標示依官方公告，不臆測。
-5. 交通頁：保留JR、札幌地鐵、真106、京急及飯店接駁資訊；真106時刻表仍需出發前核對官方班表。
-6. 旅遊須知：緊急電話、冬季注意事項、交通提醒及可勾選行李清單。勾選狀態只存在個人裝置。
-7. 基本離線：Service Worker快取網站程式與資料。離線時如無法載入Leaflet／底圖，改以簡化示意圖顯示已儲存的地點及路線站序；底圖本身不保證離線可用。
-8. 隱私：收藏及行李清單僅存在使用者自己的瀏覽器本機；不要將PIN、訂單、護照、證件、付款資料或私人聯絡資訊上傳公開repository。
+本版更新
+1. iPhone安裝：Safari開啟GitHub Pages網址 → 分享 → 加入主畫面 → 加入。可選「以網頁App方式開啟」時請開啟。
+2. 餐廳照片：優先採官方網站圖片。AOAO館內シロクマベーカリー＆使用AOAO官方餐點照；瀧野Country House使用公園官方餐廳環境照（非菜色）；Tsubame Grill及品川Kitchen提供官方菜單頁連結。若沒有可確認且可直接嵌入的官方菜色圖，不猜圖片網址。
+3. 景點一週營業時間：
+- 札幌市青少年科學館：10–4月 09:30–16:30；週一休館，另有每月最後週二、祝翌日及特別休館等例外；最後入館閉館前30分鐘。
+- AOAO SAPPORO：通常每日10:00–22:00，最終入館21:00；季節或臨時休館可能調整。
+- 瀧野鈴蘭丘陵公園：冬季12/23–3/31每日09:00–16:00；雪上設施依積雪與當日營運公告。
+- 白色戀人公園：一般園區每日10:00–19:00；付費區10:00–17:30，最終受付16:30；個別設施及店舖時間不同。
+- Maxell Aqua Park品川：官方已公布2027/1/12–1/22每日10:00–20:00，水族館最後入場19:00；適用Day 4（1/18）。
+4. 以上營業時間採官方公告交叉核對Google商家資訊。若Google與官方網站不一致，以官方網站為準；出發前再次確認當日公告。
 
-重要地圖限制
-- 本版路線圖保留站點連線及站序資訊，線段仍屬示意，不可當作精確鐵道軌跡或巴士道路導航。
-- 要做到精確沿軌道／道路，下一次需匯入並核對授權合適的路線地理資料（例如可用的OpenStreetMap線形資料）；不可只靠兩站座標自行畫直線。
-- 地圖底圖線上使用OpenStreetMap，離線不保證顯示；本版不大量快取公共圖磚。
+官方來源
+札幌市青少年科學館：https://www.ssc.slp.or.jp/guide/
+AOAO：https://aoao-sapporo.blue/guide/
+瀧野公園：https://takinopark.com/tw/guide/info/
+白色戀人公園：https://www.shiroikoibitopark.jp/daily-report/
+Maxell Aqua Park：https://www.aqua-park.jp/aqua/info/
+AOAO餐點圖：https://aoao-sapporo.blue/shop/
+瀧野Country House：https://takinopark.com/tw/facility/zone5/カントリーハウス/
+Tsubame Grill菜單：https://www.tsubame-grill.co.jp/menu/
 
-更新方式
-解壓縮後將7個檔案上傳並覆蓋GitHub repository根目錄現有檔案，再Commit changes。Actions綠色勾勾後，手機重新整理；若仍顯示舊版，關閉PWA再開啟或清除該網站快取後重載。
-
-資料來源與查核
-AOAO館內麵包吧：https://aoao-sapporo.blue/shop/
-AOAO設施與營業資訊：https://www.sapporo.travel/spot/facility/aoao/
-Tsubame Grill：https://www.tsubame-grill.co.jp/
-瀧野公園：https://takinopark.com/
-品川王子飯店：https://www.princehotels.co.jp/shinagawa/
+隱私及離線
+- 收藏與行李清單留存在各自手機本機，不會同步到GitHub。
+- 網站程式、景點文字及站點資料可離線；外部官網圖片及OpenStreetMap底圖需網路，不能保證離線顯示。
+- Public repository不得上傳訂房PIN、完整訂單、護照或付款資料。

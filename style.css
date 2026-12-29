@@ -42,3 +42,14 @@
 .offline-pin.dining{border-color:#8a6a45}
 .offline-pin.station{border-color:#3b82a0}
 @media(max-width:480px){.detail-grid{grid-template-columns:1fr}.offline-map{height:340px}.place-head{align-items:center}}
+
+/* v1.5 weekly opening hours + restaurant food imagery */
+.week-hours{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0 10px}
+.week-hours>div{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:8px;background:#f5f5ef;font-size:12px}
+.week-hours b{color:#617562}
+.week-hours span{font-variant-numeric:tabular-nums;text-align:right}
+.food-photo{display:block;width:100%;max-height:220px;object-fit:cover;border-radius:11px;margin:10px 0 12px;background:#f0eee7}
+.food-description{font-size:13px;line-height:1.7;color:#50594f;background:#f7f6f1;border-radius:9px;padding:10px;margin:8px 0}
+.source-note{font-size:11px;color:#8a8e83;margin:6px 0}
+.source-note a{color:#687c69;text-decoration:underline}
+@media(max-width:480px){.week-hours{grid-template-columns:1fr}.food-photo{max-height:190px}}
