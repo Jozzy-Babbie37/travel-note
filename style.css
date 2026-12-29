@@ -10,3 +10,35 @@
 .line-swatch{flex:0 0 26px;height:5px;margin-top:8px;border-radius:5px}
 .map-note{line-height:1.7}
 @media(max-width:480px){.time-row{grid-template-columns:58px 1fr;padding:10px 8px}.time-pill{padding:5px 7px;font-size:12px}}
+
+/* TRAVEL NOTE v1.4 */
+.place-card{padding:14px 0;border-top:1px solid #efeee9}
+.place-card:first-of-type{border-top:0}
+.place-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.fav-btn,.copy-btn{border:1px solid #d9dfd6;background:#f5f6f1;color:#596d5a;border-radius:18px;padding:6px 10px;font-size:12px;white-space:nowrap}
+.fav-btn.saved{background:#687c69;color:#fff;border-color:#687c69}
+.copy-btn{border-radius:8px}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}
+.detail-grid>div{background:#f7f6f1;border-radius:9px;padding:9px;font-size:12px;color:#50594f}
+.detail-grid small{display:block;color:#858b81;font-size:10px;margin-bottom:3px}
+.check-item{display:flex;gap:9px;align-items:center;padding:8px 0;border-top:1px solid #efeee9;font-size:13px}
+.pin{width:32px;height:32px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center;background:#fff;border:2px solid #687c69;box-shadow:0 2px 7px #0003;font-size:17px}
+.pin>*{transform:rotate(45deg)}
+.pin.attraction{border-color:#c69b42;color:#987126}
+.pin.dining{border-color:#8a6a45;color:#8a6a45}
+.pin.hotel{border-color:#687c69;color:#687c69}
+.pin.station{border-color:#3b82a0;color:#3b82a0}
+.tn-div-icon{background:transparent;border:0}
+.map-pop{min-width:170px;max-width:230px}
+.map-pop p{font-size:12px;margin:5px 0}
+.map-pop button{border:1px solid #d8dfd6;background:#f4f5ef;border-radius:8px;padding:5px 8px;color:#596d5a}
+.offline-map{position:relative;height:390px;overflow:hidden;border-radius:12px;border:1px solid #d8d9cf;background:linear-gradient(135deg,#e9eee5,#f4f1e8 55%,#e4ece7)}
+.offline-map:before,.offline-map:after{content:"";position:absolute;inset:0;background-image:linear-gradient(30deg,transparent 48%,#d7ddd1 49%,#d7ddd1 50%,transparent 51%),linear-gradient(120deg,transparent 48%,#d7ddd1 49%,#d7ddd1 50%,transparent 51%);background-size:95px 95px;opacity:.45}
+.offline-map svg{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.offline-watermark{position:absolute;right:12px;top:10px;color:#7d887b;font-size:10px;letter-spacing:1px;z-index:2}
+.offline-pin{position:absolute;z-index:3;transform:translate(-50%,-50%);border:1px solid #d3d9cf;background:#fff;border-radius:18px;padding:5px 8px;color:#4f6652;box-shadow:0 2px 5px #0002;font-size:13px}
+.offline-pin span{display:block;font-size:9px;white-space:nowrap}
+.offline-pin.attraction{border-color:#c69b42}
+.offline-pin.dining{border-color:#8a6a45}
+.offline-pin.station{border-color:#3b82a0}
+@media(max-width:480px){.detail-grid{grid-template-columns:1fr}.offline-map{height:340px}.place-head{align-items:center}}

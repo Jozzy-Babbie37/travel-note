@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "updated": "2026-12-29",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
@@ -155,7 +155,14 @@
       "address": "5-2-20 Atsubetsuchuo 1 Jo, Atsubetsu-ku, Sapporo, Japan",
       "lat": 43.0358,
       "lng": 141.472,
-      "note": "由JR新札幌站步行可達；確認休館日與星象儀場次。"
+      "note": "由JR新札幌站步行可達；確認休館日與星象儀場次。",
+      "hours": "依官方公告；出發前確認休館日與星象儀場次",
+      "price": "依展覽／星象儀票種公告",
+      "weekdayWeekend": "平日、週末及假日開放與場次可能不同，請查官方公告",
+      "reservation": "星象儀及特別活動依官方規定",
+      "family": "室內科學互動展覽；適合親子",
+      "favorite": true,
+      "id": "science"
     },
     {
       "name": "AOAO SAPPORO",
@@ -164,7 +171,14 @@
       "address": "moyuk SAPPORO 4F-6F, Minami 2 Jonishi 3 Chome, Sapporo, Japan",
       "lat": 43.057579,
       "lng": 141.353168,
-      "note": "大通站步行約3分鐘；平假日及季節營業時間以官方公告為準。"
+      "note": "大通站步行約3分鐘；平假日及季節營業時間以官方公告為準。",
+      "hours": "官方資料：10:00–22:00，最終入館21:00；可能調整",
+      "price": "依日期票價A／B制；幼兒及兒童票依官方票價表",
+      "weekdayWeekend": "全年開放為原則，臨時休館或季節調整以官網為準",
+      "reservation": "可先查官方購票頁；特別活動另確認",
+      "family": "室內水族館；設有嬰兒照護室及館內餐飲",
+      "favorite": true,
+      "id": "aoao"
     },
     {
       "name": "瀧野鈴蘭丘陵公園（中央口）",
@@ -173,7 +187,14 @@
       "address": "247 Takino, Minami-ku, Sapporo, Hokkaido, Japan",
       "lat": 42.912,
       "lng": 141.365,
-      "note": "巴士請搭真106並確認停靠中央口；直行106不等同真106。冬季設施依雪況公告。"
+      "note": "巴士請搭真106並確認停靠中央口；直行106不等同真106。冬季設施依雪況公告。",
+      "hours": "冬季開園時間依官方季節公告；雪上設施視天候及積雪",
+      "price": "冬季入園免費；特殊設施／租借依現場公告",
+      "weekdayWeekend": "設施及巴士班次可能依平日、週末、假日不同",
+      "reservation": "一般入園依官方公告；團體或特別活動另確認",
+      "family": "雪上遊具、雪橇及親子活動依中央區當日開放公告",
+      "favorite": true,
+      "id": "takino"
     },
     {
       "name": "Maxell Aqua Park 品川",
@@ -182,7 +203,30 @@
       "address": "4-10-30 Takanawa, Minato City, Tokyo, Japan",
       "lat": 35.6285,
       "lng": 139.7387,
-      "note": "品川站高輪口步行約2分鐘；營業時間與表演場次依官方公告。"
+      "note": "品川站高輪口步行約2分鐘；營業時間與表演場次依官方公告。",
+      "hours": "依官方當日營業時間及表演場次",
+      "price": "依官方票價及日期",
+      "weekdayWeekend": "週末及假日可能較繁忙；表演場次依日期",
+      "reservation": "門票與活動依官方公告",
+      "family": "室內水族館；留意表演時間及人潮",
+      "favorite": true,
+      "id": "aqua"
+    },
+    {
+      "id": "shiroi",
+      "name": "白色戀人公園",
+      "area": "札幌／宮之澤",
+      "type": "親子／主題公園",
+      "address": "2-11-36 Miyanosawa 2-jo, Nishi-ku, Sapporo, Hokkaido, Japan",
+      "lat": 43.0886,
+      "lng": 141.2721,
+      "note": "Day 2 AOAO替代方案；地鐵東西線宮之澤站步行約7分鐘。實際開放區域及付費設施請查官方公告。",
+      "hours": "依官方公告；園區部分區域與付費設施可能不同",
+      "price": "園區區域／付費設施依官方票價",
+      "weekdayWeekend": "平日、週末及假日營業安排可能不同，出發前確認",
+      "reservation": "體驗活動依官方規定",
+      "family": "親子主題園區；室內外區域依季節及天候開放",
+      "favorite": true
     }
   ],
   "transport": [
@@ -274,6 +318,141 @@
       "lng": 139.74326,
       "kind": "hotel",
       "day": "Day 4"
+    },
+    {
+      "id": "sapporo-station",
+      "name": "JR札幌站",
+      "city": "札幌",
+      "lat": 43.0687,
+      "lng": 141.3508,
+      "kind": "station",
+      "day": "Day 2／Day 4"
+    },
+    {
+      "id": "shin-sapporo",
+      "name": "JR新札幌站",
+      "city": "札幌／新札幌",
+      "lat": 43.039,
+      "lng": 141.473,
+      "kind": "station",
+      "day": "Day 2"
+    },
+    {
+      "id": "odori-station",
+      "name": "大通站",
+      "city": "札幌",
+      "lat": 43.06,
+      "lng": 141.354,
+      "kind": "station",
+      "day": "Day 2"
+    },
+    {
+      "id": "miyanosawa-station",
+      "name": "宮之澤站",
+      "city": "札幌",
+      "lat": 43.088,
+      "lng": 141.277,
+      "kind": "station",
+      "day": "Day 2備選"
+    },
+    {
+      "id": "makomanai-station",
+      "name": "真駒內站",
+      "city": "札幌南區",
+      "lat": 42.99,
+      "lng": 141.356,
+      "kind": "station",
+      "day": "Day 3"
+    },
+    {
+      "id": "shinagawa-station",
+      "name": "品川站",
+      "city": "東京／品川",
+      "lat": 35.6285,
+      "lng": 139.7387,
+      "kind": "station",
+      "day": "Day 4"
+    },
+    {
+      "id": "otorii-station",
+      "name": "大鳥居站",
+      "city": "東京／羽田",
+      "lat": 35.55196,
+      "lng": 139.74326,
+      "kind": "station",
+      "day": "Day 5"
+    },
+    {
+      "id": "aoao-cafe",
+      "name": "シロクマベーカリー＆（AOAO館內）",
+      "city": "札幌／大通",
+      "lat": 43.057579,
+      "lng": 141.353168,
+      "kind": "dining",
+      "day": "Day 2"
+    },
+    {
+      "id": "takino-country",
+      "name": "Country House",
+      "city": "瀧野公園園區內",
+      "lat": 42.9128,
+      "lng": 141.3658,
+      "kind": "dining",
+      "day": "Day 3"
+    },
+    {
+      "id": "takino-kitchen",
+      "name": "Kitchen Kinotan",
+      "city": "瀧野公園／兒童之谷",
+      "lat": 42.915,
+      "lng": 141.365,
+      "kind": "dining",
+      "day": "Day 3"
+    },
+    {
+      "id": "shinagawa-tsubame",
+      "name": "Tsubame Grill 品川駅前店",
+      "city": "東京／品川",
+      "lat": 35.6287,
+      "lng": 139.7384,
+      "kind": "dining",
+      "day": "Day 4"
+    },
+    {
+      "id": "shinagawa-foodcourt",
+      "name": "Food Court Shinagawa Kitchen",
+      "city": "東京／品川",
+      "lat": 35.6281,
+      "lng": 139.7369,
+      "kind": "dining",
+      "day": "Day 4"
+    },
+    {
+      "id": "newchitose",
+      "name": "新千歲機場 JR站",
+      "city": "北海道／千歲",
+      "lat": 42.787,
+      "lng": 141.681,
+      "kind": "station",
+      "day": "Day 1／Day 2／Day 4"
+    },
+    {
+      "id": "haneda",
+      "name": "羽田機場",
+      "city": "東京／羽田",
+      "lat": 35.5494,
+      "lng": 139.7798,
+      "kind": "station",
+      "day": "Day 4／Day 5"
+    },
+    {
+      "id": "shiroi",
+      "name": "白色戀人公園",
+      "city": "札幌／宮之澤",
+      "lat": 43.0886,
+      "lng": 141.2721,
+      "kind": "attraction",
+      "day": "Day 2備選"
     }
   ],
   "routes": [
@@ -368,22 +547,120 @@
       "note": "依飯店官方時刻表；不可預約，可能滿座。"
     }
   ],
-  "dining": [],
+  "dining": [
+    {
+      "id": "aoao-cafe",
+      "name": "シロクマベーカリー＆（AOAO館內）",
+      "area": "AOAO SAPPORO／大通",
+      "category": [
+        "咖啡／輕食",
+        "親子方便"
+      ],
+      "address": "moyuk SAPPORO 4F-6F, Minami 2 Jonishi 3 Chome, Chuo-ku, Sapporo, Japan",
+      "lat": 43.057579,
+      "lng": 141.353168,
+      "walk": "館內",
+      "hours": "10:00–22:00（最後點餐21:30；依AOAO營業狀況調整）",
+      "price": "依現場菜單",
+      "note": "館內麵包吧，提供北海道小麥可頌及飲品；全館可飲食。餐點是否符合素食需求請現場確認。",
+      "source": "https://aoao-sapporo.blue/shop/",
+      "verified": "官方設施資訊"
+    },
+    {
+      "id": "takino-country",
+      "name": "Country House（カントリーハウス）",
+      "area": "瀧野公園園區內",
+      "category": [
+        "家庭餐廳",
+        "親子方便"
+      ],
+      "address": "247 Takino, Minami Ward, Sapporo, Hokkaido 005-0862, Japan",
+      "lat": 42.9128,
+      "lng": 141.3658,
+      "walk": "園區內；請依中央區實際位置確認步行距離",
+      "hours": "資料來源列示09:00–17:30；冬季營業及位置請以公園當日公告為準",
+      "price": "依現場菜單",
+      "note": "園區內用餐／休息選項。瀧野公園範圍廣，請確認當日開放區域及店舖位置；非中央口旁的保證選項。",
+      "source": "https://takinopark.com/",
+      "verified": "園區餐飲資訊需出發前確認"
+    },
+    {
+      "id": "takino-kitchen",
+      "name": "Kitchen Kinotan（キッチンきのたん）",
+      "area": "瀧野公園／兒童之谷周邊",
+      "category": [
+        "咖啡／輕食",
+        "親子方便"
+      ],
+      "address": "Takino, Minami Ward, Sapporo, Hokkaido, Japan",
+      "lat": 42.915,
+      "lng": 141.365,
+      "walk": "園區內；依當日開放區域及園內步行路線",
+      "hours": "依冬季營業及園區公告",
+      "price": "依現場菜單",
+      "note": "園區內休息及簡餐選項；位於兒童之谷一帶，不保證從中央口短距離可達。",
+      "source": "https://takinopark.com/",
+      "verified": "園區設施資訊需出發前確認"
+    },
+    {
+      "id": "shinagawa-tsubame",
+      "name": "つばめグリル 品川駅前店（Tsubame Grill）",
+      "area": "品川／高輪口",
+      "category": [
+        "日式洋食",
+        "家庭用餐"
+      ],
+      "address": "4 Chome-10-26 Takanawa, Minato City, Tokyo 108-0074, Japan",
+      "lat": 35.6287,
+      "lng": 139.7384,
+      "walk": "品川站高輪口步行約2分鐘",
+      "hours": "週一至週日約11:00–22:00（實際依分店公告；節假日可能調整）",
+      "price": "中價位；依菜單",
+      "note": "漢堡排及日式洋食，適合想吃完整套餐的家庭。兒童餐椅及兒童餐請先向店家確認。",
+      "source": "https://www.tsubame-grill.co.jp/",
+      "verified": "分店與營業資訊出發前再確認"
+    },
+    {
+      "id": "shinagawa-foodcourt",
+      "name": "Food Court Shinagawa Kitchen",
+      "area": "品川王子大飯店 Annex Tower",
+      "category": [
+        "美食廣場",
+        "親子方便"
+      ],
+      "address": "4 Chome-10-30 Takanawa, Minato City, Tokyo 108-8611, Japan",
+      "lat": 35.6281,
+      "lng": 139.7369,
+      "walk": "品川站周邊步行可達",
+      "hours": "約11:00–22:00（最後點餐時間及櫃位營業時間各異，依官方公告）",
+      "price": "依各櫃位",
+      "note": "多種餐飲櫃位，同行者口味不同時較容易選擇；各櫃位營業時間可能不同。",
+      "source": "https://www.princehotels.co.jp/shinagawa/restaurant/",
+      "verified": "設施營業資訊出發前再確認"
+    }
+  ],
   "travelNotes": [
-    "日本緊急電話：警察 110；救護車／消防 119。",
-    "地圖底圖需連網載入；離線時仍可查看地點清單與路線文字，無法保證地圖磚可用。",
-    "本公開版不保存個人航班日期、訂房PIN、訂單、證件或付款資訊。",
-    "美居飯店免費機場接駁不可預約，可能滿座；出發前查看飯店最新班表並保留京急線備案。"
+    "日本緊急電話：警察 110；消防／救護車 119。若使用手機，請確認可撥打當地緊急電話。",
+    "冬季北海道：準備防水防滑鞋、手套、帽子、保暖層及替換襪；雪地行走放慢速度。",
+    "交通：上車前確認方向、終點站及月台；巴士請核對路線編號與下車站，真106與直行106不可混淆。",
+    "親子出遊：隨身攜帶孩子的保暖備品、飲水、簡易點心及常用藥品；藥品請保留原包裝。",
+    "重要文件及訂房資料請放在私人密碼管理工具或離線私人檔案，不要放進公開版網站。",
+    "時刻表、票價、營業時間及雪上設施均可能變動，出發前請以官方網站及現場公告為準。"
   ],
   "packing": [
-    "護照與旅行文件（自行保管，不上傳網站）",
-    "機票／訂房資料（自行保管，不上傳網站）",
-    "兒童保暖外套與雪靴",
-    "手套、帽子、圍巾",
-    "備用襪子與換洗衣物",
-    "常備藥品",
-    "行動電源與充電線",
-    "兒童零食與水壺"
+    "護照與機票（私人保管）",
+    "信用卡／交通IC卡",
+    "手機與充電器",
+    "行動電源",
+    "防水防滑雪靴",
+    "保暖外套與發熱衣",
+    "手套、毛帽、圍巾",
+    "替換襪子",
+    "孩子備用衣物",
+    "孩子常用藥品",
+    "濕紙巾與面紙",
+    "水壺與簡易點心",
+    "雨具／折疊傘"
   ],
   "timetables": {
     "takinoOutbound": {
@@ -497,6 +774,14 @@
     "mercureShuttle": "https://docs.google.com/presentation/d/1yjXuoqyWZZKoxoYgEKBMha-UrzCm-fvjZJ_GjrEjwaA/htmlpresent",
     "mercureAccess": "https://www.mercure-tokyo-haneda-airport.com/en/access/",
     "mercureShuttleNote": "飯店官方網站提供免費機場接駁巴士時刻表；班車不可預約，可能滿座。此行程搭乘前請再次確認接駁時刻及羽田航廈停靠點。",
-    "displayNote": "此為週末／假日參考班次。請於出發前以官方公告核對；若當日班表異動，以現場及官方資訊為準。"
-  }
+    "displayNote": "週末／假日參考班次；時刻表可能因季節調整，請出發前查官方公告。"
+  },
+  "routesDisplay": {
+    "note": "地圖以站點、景點及餐廳位置作為離線資料；在線時顯示底圖。路線採站序與地理示意，若無可靠官方軌道／道路線形資料，不標示為精確軌跡。"
+  },
+  "diningPending": [
+    "札幌市青少年科學館／新札幌站周邊：下一輪補上實際店家與平假日營業資訊。",
+    "瀧野公園中央口周邊：園區範圍大，先列園區內餐飲候選，需再確認冬季開放區域及步行距離。",
+    "素食需求：目前推薦資料尚未確認嚴格全素／蛋奶素條件，請勿僅依餐廳類型推定。"
+  ]
 }
