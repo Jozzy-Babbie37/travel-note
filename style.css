@@ -90,3 +90,40 @@
 /* TRAVEL NOTE v1.9 — winter emergency center */
 .emergency-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:13px 0}.emergency-shortcuts a{display:block;text-decoration:none;color:#526653;background:#f0f3ed;border:1px solid #e1e8df;border-radius:10px;padding:10px;font-size:12px;font-weight:700}.emergency-step{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:12px 0;border-top:1px solid #efeee9}.step-no{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#e8eee7;color:#526653;font-weight:700}.emergency-step p,.taxi-card p,.indoor-card p,.claim-row p{font-size:12px;color:#626b61;line-height:1.65;margin:5px 0}.emergency-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.emergency-link{display:block;text-decoration:none;color:#536853;background:#f6f6f1;border:1px solid #e7e8df;border-radius:9px;padding:10px;font-size:12px;line-height:1.55}.notice-box{margin:12px 0;padding:12px;background:#f7f3e8;border:1px solid #eee5d1;border-left:4px solid #c8a55d;border-radius:9px;font-size:12px;line-height:1.7;color:#665c48}.notice-line{font-size:12px;line-height:1.65;color:#60695f;margin:7px 0}.indoor-grid,.taxi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.indoor-card,.taxi-card{border:1px solid #e8e7df;border-radius:12px;padding:12px;background:linear-gradient(180deg,#fff,#faf9f4);min-width:0}.indoor-card h3,.taxi-card h3{font-size:14px;color:#3f5141;margin:8px 0}.indoor-top{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;color:#798477;font-size:10px}.indoor-top b{font-weight:500;background:#edf1e9;border-radius:10px;padding:2px 7px}.taxi-phone{font-size:14px;font-weight:700;color:#566e57;background:#edf2eb;border-radius:8px;padding:7px 9px;margin:8px 0}.taxi-card small{display:block;color:#8a8d83;font-size:10px;margin-bottom:2px}.insurance-summary{background:linear-gradient(135deg,#edf2eb,#f8f5ec);border:1px solid #e1e8dd;border-radius:12px;padding:14px}.insurance-summary>strong{font-size:16px;color:#425644}.insurance-pills{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}.insurance-pills span{font-size:11px;background:#fff;border:1px solid #e4e8df;border-radius:20px;padding:5px 9px;color:#596d5a}.premium{font-weight:700;color:#536b54;font-size:14px}.benefit-list{border:1px solid #e9e8e1;border-radius:10px;overflow:hidden;margin:9px 0 16px}.benefit-list>div{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-bottom:1px solid #efeee9;font-size:12px}.benefit-list>div:nth-child(odd){background:#fafaf6}.benefit-list>div:last-child{border-bottom:0}.benefit-list strong{text-align:right;color:#4e674f}.claim-row{padding:9px 0;border-top:1px solid #efeee9}.claim-row strong{font-size:13px;color:#536853}.contact-highlight{background:#edf2eb;border-radius:12px;padding:14px;margin-top:12px}.contact-highlight small{display:block;color:#758173;font-size:11px}.contact-highlight strong{display:block;font-size:23px;color:#425d45;letter-spacing:.5px}.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.contact-grid>div{background:#f4f5ef;border:1px solid #e7e9e1;border-radius:9px;padding:10px}.contact-grid span{display:block;color:#7a8378;font-size:11px}.contact-grid strong{display:block;color:#455a47;font-size:16px;margin-top:3px}
 @media(max-width:600px){.indoor-grid,.taxi-grid{grid-template-columns:1fr}.emergency-links{grid-template-columns:1fr}.benefit-list>div{font-size:11px}.contact-grid{grid-template-columns:1fr 1fr}}
+
+
+/* TRAVEL NOTE v2.0 — compact module navigation and visual guides */
+.hotel-bus-note{margin:10px 0;padding:12px;border:1px solid #dfe7dc;border-radius:11px;background:#f2f5ef}
+.hotel-bus-note>b,.hotel-bus-note>strong{display:block;color:#506650;margin:3px 0}
+.hotel-bus-note p{font-size:12px;line-height:1.65;color:#626b61}
+.emergency-module-nav{display:flex;gap:7px;overflow-x:auto;padding:4px 0 10px;margin:8px 0;scrollbar-width:thin}
+.emergency-module-nav button,.region-index button{flex:0 0 auto;border:1px solid #e0e5dc;background:#f5f6f1;color:#566957;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:650;white-space:nowrap}
+.emergency-module-nav button.selected,.region-index button.selected{background:#687c69;color:#fff;border-color:#687c69}
+.emergency-module-nav button span{margin-right:5px}
+.emergency-index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.emergency-index-card{border:1px solid #e2e6dd;background:linear-gradient(145deg,#f7f8f3,#eef2eb);border-radius:14px;padding:14px;text-align:left;color:#465a47;display:flex;flex-direction:column;gap:7px;min-height:128px}
+.emergency-index-card .index-icon{font-size:27px}
+.emergency-index-card strong{font-size:14px}
+.emergency-index-card small{font-size:11px;color:#778175;line-height:1.45}
+.emergency-index-card b{font-size:11px;margin-top:auto;color:#687c69}
+.emergency-detail-head{margin-bottom:10px}
+.back-module{border:0;background:transparent;color:#657966;font-weight:700;padding:7px 0}
+.snow-flow{display:flex;flex-direction:column;align-items:stretch;gap:3px;margin:14px 0}
+.snow-flow-step{display:flex;align-items:center;gap:12px;border:1px solid #e5e9e1;background:#f7f8f4;border-radius:11px;padding:9px 12px;color:#506550}
+.snow-flow-step span{font-size:23px;width:34px;text-align:center}
+.snow-flow-step strong{font-size:13px}
+.flow-arrow{text-align:center;color:#9aa69a;font-size:17px;line-height:1.15}
+.compact-warning{font-size:12px;font-weight:650}
+.taxi-warning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+.taxi-warning{display:flex;gap:9px;align-items:flex-start;padding:11px;border:1px solid #eadfcf;border-radius:11px;background:#fbf7ef}
+.taxi-warning>span{font-size:23px;flex:0 0 28px}
+.taxi-warning strong{font-size:12px;color:#655a49}
+.taxi-warning p{font-size:11px;line-height:1.55;color:#766e60;margin:4px 0 0}
+.claim-flow{display:flex;flex-direction:column;gap:4px;margin:12px 0}
+.claim-flow-step{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center;padding:11px;border:1px solid #e1e7dd;border-radius:11px;background:#f6f8f3}
+.claim-flow-step>span{grid-row:span 2;display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:#687c69;color:#fff;font-weight:750}
+.claim-flow-step strong{font-size:13px;color:#4f634f}
+.claim-flow-step p{font-size:11px;color:#717b70;line-height:1.5;margin:3px 0 0}
+.claim-arrow{text-align:center;color:#9aa69a;line-height:1;font-size:16px}
+.region-index{display:flex;gap:7px;overflow-x:auto;padding:4px 0 10px;margin:5px 0 8px;scrollbar-width:thin}
+@media(max-width:600px){.emergency-index-grid,.taxi-warning-grid{grid-template-columns:1fr 1fr}.emergency-index-card{min-height:120px;padding:11px}.claim-flow-step{padding:9px}}

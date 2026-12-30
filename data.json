@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
+  "version": "2.0",
   "updated": "2026-12-30",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
@@ -137,7 +137,13 @@
       "area": "札幌站西側",
       "address": "6-18-3 Kita 5 Jonishi, Chuo-ku, Sapporo, Hokkaido, Japan",
       "lat": 43.06657,
-      "lng": 141.34701
+      "lng": 141.34701,
+      "airportBus": {
+        "stop": "札幌站前（Sapporo Station）",
+        "detail": "搭乘北都交通札幌都心線／機場巴士，選擇「札幌站前」站點。飯店位於札幌站西側，從 JR 札幌站步行約 4 分鐘；下車後依實際停靠位置步行至飯店，請以當日站牌與路線地圖確認方向。",
+        "url": "https://www.hokto.co.jp/en/sapporo-chitose/",
+        "map": "https://www.google.com/maps/search/?api=1&query=Mitsui+Garden+Hotel+Sapporo"
+      }
     },
     {
       "name": "美居東京羽田機場飯店",
@@ -1326,14 +1332,6 @@
         "label": "官方服務／多語支援"
       },
       {
-        "name": "Uber Taxi｜札幌",
-        "phone": "App 叫車",
-        "hours": "App 可 24 小時提出叫車需求；實際車輛供應依地點、天候及需求變動。",
-        "features": "輸入上下車地點後選擇 Taxi；可在 App 查看預估費用及可用車種。札幌 Uber Taxi 一般車輛最多 4 位乘客；App 叫車不能在計程車排班處直接上車，需依 App 指示至合法上車點。",
-        "url": "https://www.uber.com/jp/en/r/taxi-stands/hokkaido/sapporo-hokkaido-jp/",
-        "label": "札幌叫車／排班處資訊"
-      },
-      {
         "name": "新千歲機場｜計程車乘車處",
         "phone": "0123-23-1111",
         "hours": "國內線航廈出口外有 2 處、國際線航廈出口外有 1 處計程車乘車處。",
@@ -1371,27 +1369,32 @@
       {
         "title": "先確認整體交通",
         "detail": "先查札幌市大雪資訊，再分別確認 JR、地下鐵、機場巴士及高速公路狀況。不同交通方式的停駛／恢復時間可能不同。",
-        "url": "https://www.city.sapporo.jp/kikikanri/torikumi/yukitaisaku.html"
+        "url": "https://www.city.sapporo.jp/kikikanri/torikumi/yukitaisaku.html",
+        "icon": "🌨️"
       },
       {
         "title": "新千歲機場 → 札幌：JR 快速 Airport",
         "detail": "正常情況約 37 分鐘。暴雪時可能減班、延誤或停駛，出發前查 JR 北海道運行資訊。",
-        "url": "https://www.jrhokkaido.co.jp/"
+        "url": "https://www.jrhokkaido.co.jp/",
+        "icon": "🚆"
       },
       {
         "title": "新千歲機場 → 大谷地 → 大通",
         "detail": "查詢北都交通／北海道中央巴士大谷地線是否實際發車；若抵達大谷地，再確認地下鐵東西線運行狀況。此為可查詢的替代方案，不保證暴雪時有車。",
-        "url": "https://www.hokto.co.jp/en/oyachi-chitose/"
+        "url": "https://www.hokto.co.jp/en/oyachi-chitose/",
+        "icon": "🚌"
       },
       {
         "title": "札幌市區：地下鐵＋地下街",
         "detail": "JR 或公車不穩定時，若地下鐵正常，優先使用地下鐵及地下街，減少雪地步行；仍須查當日運行公告。",
-        "url": "https://www.city.sapporo.jp/st/"
+        "url": "https://www.city.sapporo.jp/st/",
+        "icon": "🚇"
       },
       {
         "title": "多種交通同時受阻",
         "detail": "先留在航廈、車站或飯店等室內場所；聯絡航空公司及住宿方，確認改票、延住或後續安排，不要帶孩子在戶外反覆轉乘。",
-        "url": "https://www.new-chitose-airport.jp/en/"
+        "url": "https://www.new-chitose-airport.jp/en/",
+        "icon": "🚕"
       }
     ],
     "officialLinks": [
@@ -1473,6 +1476,27 @@
         "type": "主題親子設施",
         "note": "哆啦A夢主題設施；部分體驗區可能需購票，依官方公告。",
         "url": "https://www.new-chitose-airport.jp/en/doraemon/"
+      },
+      {
+        "name": "GiGO 札幌站西口",
+        "area": "札幌站西口",
+        "type": "室內遊戲中心",
+        "note": "JR 札幌站西口步行約 5 分鐘；有夾娃娃、駕駛、音樂、卡片及兒童遊戲機台。官方一般營業時間 10:00–23:30，年末年初可能調整。",
+        "url": "https://www.gigo.co.jp/shops/sapporo-nishiguchi"
+      },
+      {
+        "name": "namco Ario 札幌店",
+        "area": "苗穗／Ario 札幌",
+        "type": "遊戲中心／親子遊戲區",
+        "note": "Ario 札幌 2F；JR 苗穗站北口步行約 3 分鐘。遊戲中心 10:00–21:00，另有「すみっコぐらしあそびスタジオ」親子遊戲設施（10:00–19:00，最後入場 18:30）。",
+        "url": "https://bandainamco-am.co.jp/game_center/loc/sapporo-ario/"
+      },
+      {
+        "name": "namco 札幌 Factory 店",
+        "area": "札幌 Factory",
+        "type": "室內遊戲中心",
+        "note": "札幌 Factory 1條館 2F；有遊戲機台及夾娃娃機，適合與商場、餐飲及室內活動一起安排。官方一般營業時間 10:00–21:00；12/31、1/1 休業。",
+        "url": "https://bandainamco-am.co.jp/game_center/loc/sapporofactory/"
       }
     ],
     "insurance": {
@@ -1629,6 +1653,55 @@
         "name": "新千歲機場總機",
         "number": "0123-23-0111"
       }
+    ],
+    "taxiWarnings": [
+      [
+        "👨‍👩‍👧",
+        "乘客與行李",
+        "2 大 1 小＋行李，預約時先報人數、行李件數及車型需求。"
+      ],
+      [
+        "🧒",
+        "兒童安全座椅",
+        "日本計程車不保證備有兒童座椅；5 歲兒童搭乘前務必先確認。"
+      ],
+      [
+        "❄️",
+        "暴雪叫車風險",
+        "暴雪時可能無車、延誤或道路封閉；計程車不是保證替代方案。"
+      ],
+      [
+        "💴",
+        "先確認總費用",
+        "確認跳表／固定費率、冬季與深夜加成、迎車費、高速公路費及付款方式。"
+      ]
+    ],
+    "claimFlow": [
+      [
+        "1",
+        "🚨 先確保安全",
+        "先就醫或到安全室內場所；緊急時撥日本 119／110。"
+      ],
+      [
+        "2",
+        "📄 取得正式證明",
+        "向航空公司、交通公司或醫療機構索取事故／延誤／診斷證明。"
+      ],
+      [
+        "3",
+        "📸 保存紀錄",
+        "拍下公告、航班資訊、行李狀態及必要現場紀錄。"
+      ],
+      [
+        "4",
+        "🧾 留存單據",
+        "保存收據、付款證明、原訂單、改票及退款紀錄。"
+      ],
+      [
+        "5",
+        "📞 聯絡南山",
+        "0800-005-678，確認承保範圍、理賠條件及應備文件。"
+      ]
     ]
   }
 }
