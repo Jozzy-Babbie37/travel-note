@@ -18,7 +18,6 @@ if(page==='attractions')h=card('景點收藏｜★ 可加入我的收藏',D.attr
 if(page==='dining'){
  if(!diningRegion){
   h=card('美食推薦｜先選擇地區',`<p class="muted">區域優先分類。進入地區後，再依料理種類排列；每家店以視覺圖卡呈現。</p><div class="region-grid">${(D.diningRegions||[]).map(r=>{let count=D.dining.filter(x=>x.regionId===r.id).length;return `<button class="region-card" data-region="${esc(r.id)}"><span class="region-emoji">${r.emoji}</span><span class="region-name">${esc(r.name)}</span><span class="region-sub">${esc(r.subtitle)}</span><span class="region-count">${count} 個選項　→</span></button>`}).join('')}</div>`);
-  document.querySelectorAll('[data-region]').forEach(b=>b.onclick=()=>{diningRegion=b.dataset.region;render()});
  }else{
   const region=(D.diningRegions||[]).find(r=>r.id===diningRegion);const rows=D.dining.filter(x=>x.regionId===diningRegion);
   const order=D.diningCategoryOrder||[];const groups=[...new Set(rows.map(x=>x.foodGroup||'其他餐飲'))].sort((a,b)=>{let ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?999:ia)-(ib<0?999:ib)});
@@ -26,7 +25,6 @@ if(page==='dining'){
   const mapUrl=x=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.name+' '+(x.address||''))}`;
   const cardHtml=x=>`<article class="restaurant-card"><div class="restaurant-visual" role="img" aria-label="${esc(x.name)}：${esc(x.foodGroup)}示意圖"><span class="visual-emoji">${emoji(x)}</span><span class="visual-label">料理類型示意</span><span class="visual-brand">${esc(x.name)}</span></div><div class="restaurant-body"><div class="restaurant-title-row"><div><h4>${esc(x.name)}</h4><span class="tag">${esc(x.foodGroup)}</span></div>${favButton(x.id)}</div><p class="restaurant-food">${esc(x.mainFood||x.note||'餐點資訊請參考官方菜單')}</p><p class="muted">${esc(x.area||'')}｜${esc(x.walk||'')}</p><p class="muted">${esc(x.address||'')}</p><div class="restaurant-actions">${x.source?btn(x.source,x.sourceLabel||'官方資訊'):''}${x.menuSource?btn(x.menuSource,'官方菜單'):''}${btn(mapUrl(x),'Google Maps 導航')}${btn(x.mapsPhotos||mapUrl(x),'Google Maps 查看店家照片')}</div><p class="source-note">${esc(x.officialPhotoStatus||'圖片來源：官方資訊頁；Google Maps 僅提供照片瀏覽連結。')}</p></div></article>`;
   h=card(`<button class="back-region" id="backRegions">← 所有地區</button>${esc(region?.name||'餐廳推薦')}`,`<p class="muted">${esc(region?.description||'依料理種類排列')}</p>${groups.map(g=>`<section class="food-group"><h3>${esc(g)}</h3><div class="restaurant-grid">${rows.filter(x=>(x.foodGroup||'其他餐飲')===g).map(cardHtml).join('')}</div></section>`).join('')}`);
-  $('#backRegions').onclick=()=>{diningRegion=null;render()};
  }
 }
 if(page==='transport')h=card('交通指南',D.transport.map(x=>`<div class="item"><strong>${esc(x.name)}</strong><div class="muted">${esc(x.detail)}</div></div>`).join(''))+
@@ -34,6 +32,14 @@ card('瀧野公園真106冬季時刻表',`<p class="muted">${esc(D.timetables.ta
 card('美居東京羽田機場飯店接駁',`<p class="muted">飯店提供免費機場接駁巴士，不能預約，可能滿座。請出發前查看最新班次及乘車處，並保留京急線備案。</p>${btn(D.timetables.mercureShuttle,'飯店官方接駁時刻表')} ${btn(D.timetables.mercureAccess,'飯店交通資訊')}`);
 if(page==='travel')h=card('旅遊須知',D.travelNotes.map(x=>`<p>${esc(x)}</p>`).join('')+'<h3>行李清單</h3>'+D.packing.map((x,i)=>`<label class="check-item"><input type="checkbox" data-pack="${i}" ${localStorage.getItem('tn-pack-'+i)==='1'?'checked':''}> ${esc(x)}</label>`).join(''));
 $('#content').innerHTML=h;
+
+// Delegate region navigation after content is rendered. Binding before innerHTML
+// replacement caused the region cards to look clickable but do nothing.
+$('#content').onclick=e=>{
+ const regionButton=e.target.closest('[data-region]');
+ if(regionButton){diningRegion=regionButton.dataset.region;render();return;}
+ if(e.target.closest('#backRegions')){diningRegion=null;render();return;}
+};
 
 document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>toggleFav(b.dataset.fav));
 document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='已複製'}catch(e){b.textContent='請手動複製'}});
