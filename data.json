@@ -1,6 +1,6 @@
 {
-  "version": "1.6",
-  "updated": "2026-12-29",
+  "version": "1.7",
+  "updated": "2026-12-30",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
     {
@@ -396,298 +396,6 @@
       "detail": "Day 5：飯店提供免費定時接駁至羽田機場。不能預約，可能滿座；請先查看官方班表與搭車地點，並保留京急線備案。"
     }
   ],
-  "mapPoints": [
-    {
-      "id": "airhotel",
-      "name": "Air Terminal Hotel",
-      "city": "北海道／新千歲",
-      "lat": 42.77528,
-      "lng": 141.6925,
-      "kind": "hotel",
-      "day": "Day 1"
-    },
-    {
-      "id": "science",
-      "name": "札幌市青少年科學館",
-      "city": "札幌／新札幌",
-      "lat": 43.0358,
-      "lng": 141.472,
-      "kind": "attraction",
-      "day": "Day 2"
-    },
-    {
-      "id": "mitsui",
-      "name": "Mitsui Garden Hotel Sapporo",
-      "city": "札幌站",
-      "lat": 43.06657,
-      "lng": 141.34701,
-      "kind": "hotel",
-      "day": "Day 2–3"
-    },
-    {
-      "id": "aoao",
-      "name": "AOAO SAPPORO",
-      "city": "札幌／大通・狸小路",
-      "lat": 43.057579,
-      "lng": 141.353168,
-      "kind": "attraction",
-      "day": "Day 2"
-    },
-    {
-      "id": "takino",
-      "name": "瀧野鈴蘭丘陵公園中央口",
-      "city": "札幌南區",
-      "lat": 42.912,
-      "lng": 141.365,
-      "kind": "attraction",
-      "day": "Day 3"
-    },
-    {
-      "id": "aqua",
-      "name": "Maxell Aqua Park 品川",
-      "city": "東京／品川",
-      "lat": 35.6285,
-      "lng": 139.7387,
-      "kind": "attraction",
-      "day": "Day 4"
-    },
-    {
-      "id": "mercure",
-      "name": "美居東京羽田機場飯店",
-      "city": "東京／羽田",
-      "lat": 35.55196,
-      "lng": 139.74326,
-      "kind": "hotel",
-      "day": "Day 4"
-    },
-    {
-      "id": "sapporo-station",
-      "name": "JR札幌站",
-      "city": "札幌",
-      "lat": 43.0687,
-      "lng": 141.3508,
-      "kind": "station",
-      "day": "Day 2／Day 4"
-    },
-    {
-      "id": "shin-sapporo",
-      "name": "JR新札幌站",
-      "city": "札幌／新札幌",
-      "lat": 43.039,
-      "lng": 141.473,
-      "kind": "station",
-      "day": "Day 2"
-    },
-    {
-      "id": "odori-station",
-      "name": "大通站",
-      "city": "札幌",
-      "lat": 43.06,
-      "lng": 141.354,
-      "kind": "station",
-      "day": "Day 2"
-    },
-    {
-      "id": "miyanosawa-station",
-      "name": "宮之澤站",
-      "city": "札幌",
-      "lat": 43.088,
-      "lng": 141.277,
-      "kind": "station",
-      "day": "Day 2備選"
-    },
-    {
-      "id": "makomanai-station",
-      "name": "真駒內站",
-      "city": "札幌南區",
-      "lat": 42.99,
-      "lng": 141.356,
-      "kind": "station",
-      "day": "Day 3"
-    },
-    {
-      "id": "shinagawa-station",
-      "name": "品川站",
-      "city": "東京／品川",
-      "lat": 35.6285,
-      "lng": 139.7387,
-      "kind": "station",
-      "day": "Day 4"
-    },
-    {
-      "id": "otorii-station",
-      "name": "大鳥居站",
-      "city": "東京／羽田",
-      "lat": 35.55196,
-      "lng": 139.74326,
-      "kind": "station",
-      "day": "Day 5"
-    },
-    {
-      "id": "aoao-cafe",
-      "name": "シロクマベーカリー＆（AOAO館內）",
-      "city": "札幌／大通",
-      "lat": 43.057579,
-      "lng": 141.353168,
-      "kind": "dining",
-      "day": "Day 2"
-    },
-    {
-      "id": "takino-country",
-      "name": "Country House",
-      "city": "瀧野公園園區內",
-      "lat": 42.9128,
-      "lng": 141.3658,
-      "kind": "dining",
-      "day": "Day 3"
-    },
-    {
-      "id": "takino-kitchen",
-      "name": "Kitchen Kinotan",
-      "city": "瀧野公園／兒童之谷",
-      "lat": 42.915,
-      "lng": 141.365,
-      "kind": "dining",
-      "day": "Day 3"
-    },
-    {
-      "id": "shinagawa-tsubame",
-      "name": "Tsubame Grill 品川駅前店",
-      "city": "東京／品川",
-      "lat": 35.6287,
-      "lng": 139.7384,
-      "kind": "dining",
-      "day": "Day 4"
-    },
-    {
-      "id": "shinagawa-foodcourt",
-      "name": "Food Court Shinagawa Kitchen",
-      "city": "東京／品川",
-      "lat": 35.6281,
-      "lng": 139.7369,
-      "kind": "dining",
-      "day": "Day 4"
-    },
-    {
-      "id": "newchitose",
-      "name": "新千歲機場 JR站",
-      "city": "北海道／千歲",
-      "lat": 42.787,
-      "lng": 141.681,
-      "kind": "station",
-      "day": "Day 1／Day 2／Day 4"
-    },
-    {
-      "id": "haneda",
-      "name": "羽田機場",
-      "city": "東京／羽田",
-      "lat": 35.5494,
-      "lng": 139.7798,
-      "kind": "station",
-      "day": "Day 4／Day 5"
-    },
-    {
-      "id": "shiroi",
-      "name": "白色戀人公園",
-      "city": "札幌／宮之澤",
-      "lat": 43.0886,
-      "lng": 141.2721,
-      "kind": "attraction",
-      "day": "Day 2備選"
-    }
-  ],
-  "routes": [
-    {
-      "name": "JR快速Airport",
-      "area": "北海道",
-      "color": "#3B82A0",
-      "stops": [
-        "新千歲機場",
-        "札幌"
-      ],
-      "note": "約40分鐘；Day 2進札幌、Day 4回新千歲。"
-    },
-    {
-      "name": "JR千歲線",
-      "area": "札幌",
-      "color": "#3B82A0",
-      "stops": [
-        "札幌",
-        "新札幌"
-      ],
-      "note": "約9–12分鐘；Day 2前往青少年科學館。"
-    },
-    {
-      "name": "札幌地鐵東西線（AOAO方案）",
-      "area": "札幌",
-      "color": "#D49A42",
-      "stops": [
-        "新札幌",
-        "大通"
-      ],
-      "note": "大通站步行約3分鐘到AOAO。"
-    },
-    {
-      "name": "札幌地鐵東西線（白色戀人公園方案）",
-      "area": "札幌",
-      "color": "#D49A42",
-      "stops": [
-        "新札幌",
-        "宮之澤"
-      ],
-      "note": "宮之澤站步行約7分鐘；與AOAO二選一。"
-    },
-    {
-      "name": "札幌地鐵南北線",
-      "area": "札幌",
-      "color": "#4C8B70",
-      "stops": [
-        "札幌／大通",
-        "真駒內"
-      ],
-      "note": "Day 3搭至真駒內轉乘真106。"
-    },
-    {
-      "name": "北海道中央巴士真106",
-      "area": "札幌南區",
-      "color": "#9B6BB3",
-      "stops": [
-        "真駒內站",
-        "瀧野公園中央口"
-      ],
-      "note": "約30分鐘；中央口請搭真106，不搭只停東口的直行106。"
-    },
-    {
-      "name": "京急機場線",
-      "area": "東京",
-      "color": "#C45B5B",
-      "stops": [
-        "羽田機場",
-        "品川"
-      ],
-      "note": "Day 4前往Aqua Park；品川站高輪口步行約2分鐘。"
-    },
-    {
-      "name": "京急機場線",
-      "area": "東京",
-      "color": "#C45B5B",
-      "stops": [
-        "大鳥居站",
-        "羽田機場"
-      ],
-      "note": "Day 5飯店至大鳥居站步行約4分鐘，搭京急線往羽田。"
-    },
-    {
-      "name": "美居免費機場接駁",
-      "area": "東京",
-      "color": "#9B6BB3",
-      "stops": [
-        "美居東京羽田機場飯店",
-        "羽田機場航廈"
-      ],
-      "note": "依飯店官方時刻表；不可預約，可能滿座。"
-    }
-  ],
   "dining": [
     {
       "id": "aoao-cafe",
@@ -706,9 +414,14 @@
       "note": "館內麵包吧，提供北海道小麥可頌及飲品；全館可飲食。餐點是否符合素食需求請現場確認。",
       "source": "https://aoao-sapporo.blue/shop/",
       "verified": "官方設施資訊",
-      "image": "https://aoao-sapporo.blue/wp-content/uploads/slider/cache/63a9914e0f4706a1ebf0ad43fee812cd/1203_0003-scaled.jpg",
-      "imageAlt": "AOAO官方餐點照片：可頌三明治與烤製麵包",
-      "mainFood": "北海道小麥可頌、鮭魚炸物三明治、馬鈴薯奶油可樂餅三明治、起司可頌。"
+      "mainFood": "北海道小麥可頌、鮭魚炸物三明治、馬鈴薯奶油可樂餅三明治、起司可頌。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "咖啡／輕食",
+      "foodEmoji": "☕",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%AD%E3%82%AF%E3%83%9E%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%EF%BC%86%EF%BC%88AOAO%E9%A4%A8%E5%85%A7%EF%BC%89%20moyuk%20SAPPORO%204F-6F%2C%20Minami%202%20Jonishi%203%20Chome%2C%20Chuo-ku%2C%20Sapporo%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "takino-country",
@@ -727,10 +440,14 @@
       "note": "位於園區東口側，非中央口旁；從中央區前往請依園內開放動線確認。",
       "source": "https://takinopark.com/",
       "verified": "園區餐飲資訊需出發前確認",
-      "image": "https://takinopark.com/wp/wp-content/uploads/2026/01/1-4.png",
-      "imageAlt": "瀧野公園官方照片：Country House 餐廳內部空間",
       "mainFood": "園區餐廳，供應熱食及簡餐；官方菜單依季節更換。已確認冬季營運期間，尚未取得可直接嵌入的官方主食圖片。",
-      "imageNote": "此為餐廳環境照，非主食照片"
+      "regionId": "takino",
+      "regionName": "瀧野鈴蘭公園區",
+      "foodGroup": "家庭餐廳／簡餐",
+      "foodEmoji": "🍽️",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=Country%20House%EF%BC%88%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%B9%EF%BC%89%20247%20Takino%2C%20Minami%20Ward%2C%20Sapporo%2C%20Hokkaido%20005-0862%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "takino-kitchen",
@@ -749,9 +466,14 @@
       "note": "園區內休息及簡餐選項；位於兒童之谷一帶，不保證從中央口短距離可達。",
       "source": "https://takinopark.com/",
       "verified": "園區設施資訊需出發前確認",
-      "image": "",
-      "imageAlt": "",
-      "mainFood": "冬季菜單與營運情況待園區當日公告核實；不先推定固定主食。"
+      "mainFood": "冬季菜單與營運情況待園區當日公告核實；不先推定固定主食。",
+      "regionId": "takino",
+      "regionName": "瀧野鈴蘭公園區",
+      "foodGroup": "咖啡／輕食",
+      "foodEmoji": "☕",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=Kitchen%20Kinotan%EF%BC%88%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%81%8D%E3%81%AE%E3%81%9F%E3%82%93%EF%BC%89%20Takino%2C%20Minami%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "shinagawa-tsubame",
@@ -768,12 +490,17 @@
       "hours": "週一、週三–週日 11:00–21:00；週二公休（店家頁面目前列示，出發前再核對）",
       "price": "中價位；依菜單",
       "note": "漢堡排及日式洋食，適合想吃完整套餐的家庭。兒童餐椅及兒童餐請先向店家確認。",
-      "source": "https://www.tsubame-grill.co.jp/menu/",
+      "source": "https://www.tsubame-grill.co.jp/storeinfo/",
       "verified": "分店與營業資訊出發前再確認",
-      "image": "",
-      "imageAlt": "",
       "mainFood": "招牌漢堡排淋自製牛肉燉醬；另有和風漢堡排、德式漢堡排、奶油可樂餅及香腸。 店家頁面列示週二公休，週一及週三至週日營業。",
-      "imageNote": "官網菜單頁含招牌漢堡排照片"
+      "regionId": "tokyo",
+      "regionName": "東京品川區",
+      "foodGroup": "日式洋食／漢堡排",
+      "foodEmoji": "🍽️",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%B0%E3%82%81%E3%82%B0%E3%83%AA%E3%83%AB%20%E5%93%81%E5%B7%9D%E9%A7%85%E5%89%8D%E5%BA%97%EF%BC%88Tsubame%20Grill%EF%BC%89%204%20Chome-10-26%20Takanawa%2C%20Minato%20City%2C%20Tokyo%20108-0074%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "menuSource": "https://www.tsubame-grill.co.jp/menu/",
+      "sourceLabel": "官方分店資訊"
     },
     {
       "id": "shinagawa-foodcourt",
@@ -792,10 +519,14 @@
       "note": "多種餐飲櫃位，同行者口味不同時較容易選擇；各櫃位營業時間可能不同。",
       "source": "https://www.princehotels.co.jp/shinagawa/restaurant/",
       "verified": "設施營業資訊出發前再確認",
-      "image": "",
-      "imageAlt": "",
       "mainFood": "美食廣場含日式料理、拉麵、烏龍麵、咖哩、披薩及義大利麵等多種櫃位；官方菜單依櫃位更新。",
-      "imageNote": "官方餐飲頁面可查看櫃位及菜單；部分菜單另有PDF"
+      "regionId": "tokyo",
+      "regionName": "東京品川區",
+      "foodGroup": "美食廣場／多國料理",
+      "foodEmoji": "🍴",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=Food%20Court%20Shinagawa%20Kitchen%204%20Chome-10-30%20Takanawa%2C%20Minato%20City%2C%20Tokyo%20108-8611%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "sapporo-yayoiken",
@@ -812,7 +543,15 @@
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "日式定食、烤魚、炸雞及豬肉料理；熟悉的連鎖定食選擇。",
       "note": "家庭用餐方便；有兒童菜單資訊。",
-      "source": "https://store.yayoiken.com/b/yayoiken/info/1754/"
+      "source": "https://store.yayoiken.com/b/yayoiken/info/1754/",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "日式定食／飯類",
+      "foodEmoji": "🍱",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%BD%8C%E7%94%9F%E8%BB%92%20Yayoiken%20%E6%9C%AD%E5%B9%8C%E7%AB%99%E5%8D%97%E5%8F%A3%E5%BA%97%201%20Chome-1%20Kita%203%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%20001-0000%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方分店資訊",
+      "menuSource": "https://www.yayoiken.com/menu/"
     },
     {
       "id": "sapporo-ootoya",
@@ -829,7 +568,15 @@
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "日式家常定食、烤魚、炸雞、豬排及蔬菜配菜。",
       "note": "大樓資訊列為禁菸並歡迎兒童；雨雪天可利用地下通道。",
-      "source": "https://www.nissei-sapporo.com/"
+      "source": "https://store.ootoya.com/detail/27222/",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "日式定食／飯類",
+      "foodEmoji": "🍱",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%88%B6%E5%B1%8B%20OOTOYA%20%E6%97%A5%E7%94%9F%E6%9C%AD%E5%B9%8C%E5%A4%A7%E6%A8%93%E5%BA%97%20B1F%2C%20Nissei%20Sapporo%20Building%2C%204-1-1%20Kita%203-Jo%20Nishi%2C%20Chuo-Ku%2C%20Sapporo%2C%20Hokkaido%20060-0003%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方分店資訊",
+      "menuSource": "https://www.ootoya.com/menu/"
     },
     {
       "id": "sapporo-hanamaru",
@@ -845,14 +592,22 @@
       "hours": "每日11:00–22:00（最後點餐約21:30；依設施公告）",
       "price": "約¥2,000–¥3,000／人",
       "mainFood": "北海道新鮮魚貨、季節握壽司及海鮮品項。",
-      "note": "親子可用餐；人氣高，現場取號候位，尖峰可能等候較久。",
-      "source": "https://www.sushi-hanamaru.com/"
+      "note": "北海道季節魚貨與握壽司。官方頁面提醒：熱門時段可能提前結束受理，且不接受座位預約。",
+      "source": "https://www.sushi-hanamaru.com/store/details/s03.html",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "壽司／海鮮",
+      "foodEmoji": "🍣",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E5%AE%A4%E8%8A%B1%E3%81%BE%E3%82%8B%20Nemuro%20Hanamaru%20JR%20Tower%20Stellar%20Place%E5%BA%97%20Stellar%20Place%20Center%206F%2C%20Kita%205%20Jonishi%202%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方分店資訊",
+      "menuSource": "https://www.sushi-hanamaru.com/menu/"
     },
     {
       "id": "sapporo-kura",
       "section": "札幌車站／三井花園飯店周邊｜搭地鐵延伸選項",
       "name": "くら寿司 Kura Sushi LaSora札幌店",
-      "area": "東札幌／LaSora Sapporo B Town 2F",
+      "area": "東札幌／LaSora Sapporo B Town 2F（地鐵延伸）",
       "category": [
         "迴轉壽司",
         "親子連鎖餐廳"
@@ -863,7 +618,15 @@
       "price": "依盤色及菜單；平價連鎖迴轉壽司",
       "mainFood": "熟悉的迴轉壽司、炸物、麵食及甜點。",
       "note": "札幌市內有分店，但不在飯店步行範圍；安排東札幌一帶行程時再前往。",
-      "source": "https://www.kurasushi.co.jp/"
+      "source": "https://shop.kurasushi.co.jp/detail/570",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "壽司／海鮮",
+      "foodEmoji": "🍣",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20Kura%20Sushi%20LaSora%E6%9C%AD%E5%B9%8C%E5%BA%97%20B%20Town%202F%2C%20LaSora%20Sapporo%2C%201-1-1%20Higashisapporo%203%20Jo%2C%20Shiroishi%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方分店資訊",
+      "menuSource": "https://www.kurasushi.co.jp/menu/"
     },
     {
       "id": "sapporo-tamura",
@@ -880,7 +643,14 @@
       "price": "中高價位；晚餐較高",
       "mainFood": "北海道和牛燒肉、牛舌及多人分享套餐。",
       "note": "保留為燒烤首選之一；兒童可入店，較適合想吃一頓正式燒肉時。",
-      "source": "https://www.akarengaterrace.jp/"
+      "source": "https://www.akarengaterrace.jp/",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "燒肉／燒烤",
+      "foodEmoji": "🥩",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=YAKINIKU%20BAR%20TAMURA%20%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8CTerrace%E5%BA%97%203F%2C%20Sapporo%20Mitsui%20JP%20Building%2C%204-1%20Kita%202%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "sapporo-ippin",
@@ -896,7 +666,14 @@
       "hours": "每日11:00–22:00",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "十勝風炭烤豬肉丼，另有湯品及配菜。",
-      "note": "菜色單純、出餐直接，適合想吃肉類丼飯的家庭。"
+      "note": "菜色單純、出餐直接，適合想吃肉類丼飯的家庭。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "日式定食／飯類",
+      "foodEmoji": "🍱",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%8B%9D%E8%B1%9A%E4%B8%BC%E3%81%84%E3%81%A3%E3%81%B4%E3%82%93%20Tokachi%20Butadon%20Ippin%20Stellar%20Place%E5%BA%97%20Stellar%20Place%20Center%206F%2C%20Kita%205%20Jonishi%203%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0005%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "sapporo-en-udon",
@@ -913,7 +690,14 @@
       "price": "約¥1,000／人起",
       "mainFood": "高湯茶泡飯、肉烏龍麵及日式簡餐。",
       "note": "店家資訊列為兒童可入店；座位以吧台為主，較適合簡單快速用餐。",
-      "source": "https://byo.co.jp/dashichazuke-en/"
+      "source": "https://byo.co.jp/dashichazuke-en/",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "麵食／烏龍麵",
+      "foodEmoji": "🍜",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%81%A0%E3%81%97%E8%8C%B6%E6%BC%AC%E3%81%91%EF%BC%8B%E8%82%89%E3%81%86%E3%81%A9%E3%82%93%20%E3%81%88%E3%82%93%20%E6%97%A5%E6%9C%AC%E7%94%9F%E5%91%BD%E6%9C%AD%E5%B9%8C%E5%A4%A7%E6%A8%93%E5%BA%97%20B1F%2C%20Nippon%20Life%20Sapporo%20Building%2C%204-1-1%20Kita%203%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0003%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "sapporo-fudo",
@@ -929,7 +713,14 @@
       "hours": "平日16:00–23:30；週末13:00–23:30",
       "price": "平價至中價位",
       "mainFood": "鹽味成吉思汗、內臟燒肉及牛舌。",
-      "note": "雖保留原先推薦，但店家資訊列有未滿20歲不得入店及吸菸規定，請勿帶孩子前往；僅列成人備選。"
+      "note": "雖保留原先推薦，但店家資訊列有未滿20歲不得入店及吸菸規定，請勿帶孩子前往；僅列成人備選。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "燒肉／燒烤（成人備選）",
+      "foodEmoji": "🥩",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E9%85%92%E5%A0%B4%E9%A2%A8%E5%9C%9F%20%E6%9C%AD%E5%B9%8C%E7%AB%99%E5%89%8D%E5%BA%97%202F%2C%20Sapporo%20TR%20Building%2C%202%20Chome%20Kita%204%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "sapporo-kineya",
@@ -946,7 +737,14 @@
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "烏龍麵、蕎麥麵、天婦羅及丼飯套餐。",
       "note": "兒童可入店；下雪天不必走到地面。",
-      "source": "https://www.gourmet-kineya.co.jp/"
+      "source": "https://www.gourmet-kineya.co.jp/",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "麵食／烏龍麵",
+      "foodEmoji": "🍜",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B5%E5%B1%8B%20Kineya%20%E6%9C%AD%E5%B9%8CAPIA%E5%BA%97%20APIA%20B1F%2C%20Kita%205%20Jonishi%204%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方資訊／菜單"
     },
     {
       "id": "sapporo-yagumo",
@@ -962,7 +760,14 @@
       "hours": "每日11:00–22:00",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "蕎麥麵、天婦羅及日式套餐。",
-      "note": "適合想吃清爽麵食或天婦羅的家庭。"
+      "note": "適合想吃清爽麵食或天婦羅的家庭。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "麵食／蕎麥麵",
+      "foodEmoji": "🍜",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E3%81%B7%E3%82%89%E3%81%A8%E3%81%9D%E3%81%B0%20%E5%85%AB%E9%9B%B2%20Yagumo%20Stellar%20Place%E5%BA%97%20Stellar%20Place%206F%2C%20Kita%205%20Jonishi%204%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "sapporo-minoru",
@@ -978,7 +783,14 @@
       "hours": "每日11:00–22:00",
       "price": "中價位",
       "mainFood": "使用北海道食材的定食、洋食及甜點。",
-      "note": "適合正餐或用餐後休息；餐點內容依季節調整。"
+      "note": "適合正餐或用餐後休息；餐點內容依季節調整。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "日式洋食／家庭餐",
+      "foodEmoji": "🍽️",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%AE%E3%82%8B%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%20Minoru%20Dining%20Stellar%20Place%20Center%206F%2C%20Kita%205%20Jonishi%203%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "sapporo-yutori",
@@ -994,7 +806,14 @@
       "hours": "每日10:00–20:00",
       "price": "中價位",
       "mainFood": "家常風格套餐、季節甜點及飲品。",
-      "note": "有兒童餐、嬰兒椅及推車友善資訊，適合想坐下來慢慢吃的家庭。"
+      "note": "有兒童餐、嬰兒椅及推車友善資訊，適合想坐下來慢慢吃的家庭。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "咖啡／甜點／家庭餐",
+      "foodEmoji": "🍰",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%86%E3%81%A8%E3%82%8A%E3%81%AE%E7%A9%BA%E9%96%93%20Yutori%20no%20Kukan%20%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97%20Daimaru%20Sapporo%205F%2C%20Kita%205%20Jonishi%204%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "sapporo-shiki-hanamaru",
@@ -1012,7 +831,15 @@
       "price": "午餐約¥1,000–¥2,000；晚餐較高",
       "mainFood": "花丸壽司、炭火爐端燒、干物及海鮮小菜。",
       "note": "最接近「壽司＋濱燒／爐端燒」的選擇；店家資訊列有兒童可入店、兒童餐及可預約座位。",
-      "source": "https://www.sushi-hanamaru.com/store/details/s14.html?p=b#store"
+      "source": "https://www.sushi-hanamaru.com/store/details/s14.html?p=b#store",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "壽司／海鮮／爐端燒",
+      "foodEmoji": "🍣",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E5%8F%B8%E3%81%A8%E7%82%89%E7%AB%AF%E7%84%BC%20%E5%9B%9B%E5%AD%A3%E8%8A%B1%E3%81%BE%E3%82%8B%20%E5%8C%97%E5%8F%A3%E5%BA%97%20B1F%2C%20NCO%20Sapporo%2C%201-2-6%20Kita%207%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方分店資訊",
+      "menuSource": "https://www.sushi-hanamaru.com/menu/"
     },
     {
       "id": "sapporo-umihe",
@@ -1028,7 +855,14 @@
       "hours": "平日約16:00起；週末有午餐時段，晚間營業至深夜",
       "price": "中價位",
       "mainFood": "北海道海鮮、刺身、烤物及其他日式料理。",
-      "note": "海鮮居酒屋型態，適合大人想吃海鮮、孩子也需要其他熟食選項時；入店前確認座位及當日營業時間。"
+      "note": "海鮮居酒屋型態，適合大人想吃海鮮、孩子也需要其他熟食選項時；入店前確認座位及當日營業時間。",
+      "regionId": "sapporo",
+      "regionName": "札幌地區",
+      "foodGroup": "壽司／海鮮／爐端燒",
+      "foodEmoji": "🍣",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E3%81%B8%20ASTY%E5%BA%97%201F%2C%20Asty%2045%2C%205%20Chome%20Kita%204%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "shiroi-entrepot",
@@ -1045,7 +879,15 @@
       "price": "約¥1,200–¥1,800；兒童餐約¥700",
       "mainFood": "湯咖哩、雞肉咖哩、牛筋咖哩及兒童餐。",
       "note": "適合安排公園行程中的正餐；不接受座位預約。",
-      "source": "https://www.shiroikoibitopark.jp/restaurant/entrepot/"
+      "source": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+      "regionId": "shiroi",
+      "regionName": "白色戀人公園區",
+      "foodGroup": "咖哩／正餐",
+      "foodEmoji": "🍛",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%81%82%E3%82%93%E3%81%A8%E3%82%8B%E3%81%BD%E3%83%BC%20ENTREPOT%202%20Chome-11-36%20Miyanosawa%202%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0052%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方餐廳／菜單",
+      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/entrepot/"
     },
     {
       "id": "shiroi-butlers",
@@ -1063,7 +905,15 @@
       "price": "約¥500–¥1,500",
       "mainFood": "白色戀人霜淇淋、巧克力飲品、義大利麵及輕食；有兒童餐。",
       "note": "非常適合逛園區途中坐下來休息、補充體力；位於免費區。",
-      "source": "https://www.shiroikoibitopark.jp/restaurant/"
+      "source": "https://www.shiroikoibitopark.jp/restaurant/",
+      "regionId": "shiroi",
+      "regionName": "白色戀人公園區",
+      "foodGroup": "咖啡／甜點／輕食",
+      "foodEmoji": "🍰",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%90%E3%83%88%E3%83%A9%E3%83%BC%E3%82%BA%E3%83%AF%E3%83%BC%E3%83%95%20Cafe%20BUTLERS%20WHARF%202%20Chome-11-36%20Miyanosawa%202%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0052%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方餐廳／菜單",
+      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/"
     },
     {
       "id": "shiroi-oxford",
@@ -1080,7 +930,15 @@
       "price": "約¥1,200–¥3,700",
       "mainFood": "白色戀人聖代、巧克力飲品、鬆餅及蛋糕甜點。",
       "note": "最推薦的坐下來休息甜點店之一；進入所在區域可能需購買付費區門票。",
-      "source": "https://www.shiroikoibitopark.jp/restaurant/lounge/"
+      "source": "https://www.shiroikoibitopark.jp/restaurant/",
+      "regionId": "shiroi",
+      "regionName": "白色戀人公園區",
+      "foodGroup": "咖啡／甜點／輕食",
+      "foodEmoji": "🍰",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8%E3%83%BB%E3%82%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%89%20Chocolate%20Lounge%20OXFORD%202%20Chome-11-36%20Miyanosawa%202%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0052%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "官方餐廳／菜單",
+      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/"
     },
     {
       "id": "shiroi-fireburg",
@@ -1096,7 +954,14 @@
       "hours": "每日11:00–21:00",
       "price": "約¥1,000–¥2,000",
       "mainFood": "鐵板漢堡排、炸雞及咖哩套餐。",
-      "note": "公園外較完整的正餐選擇，適合想吃熱食套餐的家庭。"
+      "note": "公園外較完整的正餐選擇，適合想吃熱食套餐的家庭。",
+      "regionId": "shiroi",
+      "regionName": "白色戀人公園區",
+      "foodGroup": "漢堡排／家庭餐",
+      "foodEmoji": "🍽️",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A1%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B0%20FireBurg%20%E5%AE%AE%E4%B9%8B%E6%BE%A4%E5%BA%97%202%20Chome-3-1%20Miyanosawa%201%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0051%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "shiroi-ichimaru",
@@ -1112,7 +977,14 @@
       "hours": "午餐11:00–15:45；晚餐17:00–23:45（週末時段不同）",
       "price": "約¥1,000–¥2,000",
       "mainFood": "札幌味噌拉麵及叉燒拉麵。",
-      "note": "想吃札幌風味拉麵時可選；距離公園不如園內咖啡店方便。"
+      "note": "想吃札幌風味拉麵時可選；距離公園不如園內咖啡店方便。",
+      "regionId": "shiroi",
+      "regionName": "白色戀人公園區",
+      "foodGroup": "麵食／拉麵",
+      "foodEmoji": "🍜",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E5%9B%9B%E4%BB%A3%E7%9B%AE%E3%81%84%E3%81%A1%E3%81%BE%E3%82%8B%20Ichimaru%2021%20Chome-1-20%20Nishimachiminami%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0062%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
     },
     {
       "id": "shiroi-route148",
@@ -1129,7 +1001,106 @@
       "hours": "每日10:00–17:00",
       "price": "依甜點及飲品品項",
       "mainFood": "ISHIYA相關甜點、冰淇淋及咖啡飲品。",
-      "note": "適合離開公園後再補一份甜點；位置靠近宮之澤站，不在公園園區內。"
+      "note": "適合離開公園後再補一份甜點；位置靠近宮之澤站，不在公園園區內。",
+      "regionId": "shiroi",
+      "regionName": "白色戀人公園區",
+      "foodGroup": "咖啡／甜點／輕食",
+      "foodEmoji": "🍰",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=Route148%EF%BC%88%E3%83%AB%E3%83%BC%E3%83%88%E3%82%A4%E3%82%B7%E3%83%A4%EF%BC%89%E8%A5%BF%E3%81%AE%E7%94%BA%E3%81%84%E3%81%93%E3%81%84%E3%81%AE%E9%A7%85%201%20Chome-4-3%20Miyanosawa%201%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0051%2C%20Japan",
+      "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
+      "sourceLabel": "Google Maps 店家資訊"
+    },
+    {
+      "id": "airport-yoshinoya",
+      "name": "吉野家 新千歲機場店",
+      "area": "新千歲機場國內線1F",
+      "address": "New Chitose Airport Domestic Terminal 1F, Bibi, Chitose, Hokkaido, Japan",
+      "walk": "國內線航廈內",
+      "hours": "08:00–21:00（最後點餐20:00；以機場公告為準）",
+      "price": "依現場菜單",
+      "note": "牛肉飯、外帶便當；適合需要快速用餐的情況。",
+      "mainFood": "牛丼、外帶便當",
+      "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/205/",
+      "verified": "新千歲機場官方店鋪頁",
+      "category": [
+        "日式定食／飯類"
+      ],
+      "regionId": "airport",
+      "regionName": "新千歲機場區",
+      "foodGroup": "日式定食／飯類",
+      "foodEmoji": "🍚",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E9%87%8E%E5%AE%B6%20%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4%E5%BA%97%20New%20Chitose%20Airport%20Domestic%20Terminal%201F%2C%20Bibi%2C%20Chitose%2C%20Hokkaido%2C%20Japan",
+      "sourceLabel": "官方店鋪資訊／菜單",
+      "officialPhotoStatus": "官方店鋪頁含商品／餐點介紹；未複製圖片檔"
+    },
+    {
+      "id": "airport-ramen-dojo",
+      "name": "北海道拉麵道場",
+      "area": "新千歲機場國內線3F",
+      "address": "New Chitose Airport Domestic Terminal 3F, Bibi, Chitose, Hokkaido, Japan",
+      "walk": "國內線航廈內",
+      "hours": "09:00–21:00（各店最後點餐時間可能不同）",
+      "price": "依各店菜單",
+      "note": "集合多家北海道拉麵店，可依湯頭與配料選擇。",
+      "mainFood": "味噌拉麵、鹽味拉麵及北海道特色拉麵",
+      "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/eat/",
+      "verified": "新千歲機場官方餐廳目錄",
+      "category": [
+        "拉麵／麵食"
+      ],
+      "regionId": "airport",
+      "regionName": "新千歲機場區",
+      "foodGroup": "麵食／拉麵",
+      "foodEmoji": "🍜",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E6%8B%89%E9%BA%B5%E9%81%93%E5%A0%B4%20New%20Chitose%20Airport%20Domestic%20Terminal%203F%2C%20Bibi%2C%20Chitose%2C%20Hokkaido%2C%20Japan",
+      "sourceLabel": "官方店鋪資訊／菜單",
+      "officialPhotoStatus": "官方店鋪頁含商品／餐點介紹；未複製圖片檔"
+    },
+    {
+      "id": "airport-sapporo-hien",
+      "name": "SAPPORO HIENN 飛燕",
+      "area": "新千歲機場國內線3F",
+      "address": "New Chitose Airport Domestic Terminal 3F, Bibi, Chitose, Hokkaido, Japan",
+      "walk": "國內線航廈內",
+      "hours": "平日10:00–21:00；週末9:00–21:00（最後點餐20:30）",
+      "price": "依現場菜單",
+      "note": "札幌鹽味拉麵及味噌拉麵。",
+      "mainFood": "招牌札幌鹽味拉麵、味噌拉麵",
+      "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/273/",
+      "verified": "新千歲機場官方店鋪頁",
+      "category": [
+        "拉麵／麵食"
+      ],
+      "regionId": "airport",
+      "regionName": "新千歲機場區",
+      "foodGroup": "麵食／拉麵",
+      "foodEmoji": "🍜",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=SAPPORO%20HIENN%20%E9%A3%9B%E7%87%95%20New%20Chitose%20Airport%20Domestic%20Terminal%203F%2C%20Bibi%2C%20Chitose%2C%20Hokkaido%2C%20Japan",
+      "sourceLabel": "官方店鋪資訊／菜單",
+      "officialPhotoStatus": "官方店鋪頁含商品／餐點介紹；未複製圖片檔"
+    },
+    {
+      "id": "airport-lawson",
+      "name": "LAWSON 新千歲機場國際線到達店",
+      "area": "新千歲機場國際線2F",
+      "address": "New Chitose Airport International Terminal 2F, Bibi, Chitose, Hokkaido, Japan",
+      "walk": "國際線到達大廳附近",
+      "hours": "依機場官方店鋪目錄及現場公告；作為晚間備案",
+      "price": "依商品標示",
+      "note": "晚間抵達時可作為便利商店備案；非餐廳。",
+      "mainFood": "飯糰、三明治、便當及飲料等便利商店商品",
+      "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/",
+      "verified": "新千歲機場官方店鋪目錄",
+      "category": [
+        "便利商店／簡餐"
+      ],
+      "regionId": "airport",
+      "regionName": "新千歲機場區",
+      "foodGroup": "便利商店／簡餐",
+      "foodEmoji": "🍙",
+      "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=LAWSON%20%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4%E5%9C%8B%E9%9A%9B%E7%B7%9A%E5%88%B0%E9%81%94%E5%BA%97%20New%20Chitose%20Airport%20International%20Terminal%202F%2C%20Bibi%2C%20Chitose%2C%20Hokkaido%2C%20Japan",
+      "sourceLabel": "官方店鋪資訊／菜單",
+      "officialPhotoStatus": "官方店鋪頁含商品／餐點介紹；未複製圖片檔"
     }
   ],
   "travelNotes": [
@@ -1269,14 +1240,69 @@
     "mercureShuttleNote": "飯店官方網站提供免費機場接駁巴士時刻表；班車不可預約，可能滿座。此行程搭乘前請再次確認接駁時刻及羽田航廈停靠點。",
     "displayNote": "週末／假日參考班次；時刻表可能因季節調整，請出發前查官方公告。"
   },
-  "routesDisplay": {
-    "note": "地圖以站點、景點及餐廳位置作為離線資料；在線時顯示底圖。路線採站序與地理示意，若無可靠官方軌道／道路線形資料，不標示為精確軌跡。"
-  },
   "diningPending": [
     "札幌站周邊清單分為步行可達、車站商場內及需搭地鐵延伸選項；Kura Sushi LaSora店不在飯店步行圈。",
     "ホルモン酒場風土店家資訊列有未滿20歲不得入店及吸菸規定，已獨立標示為成人備選，勿帶孩子前往。",
     "白色戀人公園內餐飲包含免費區與付費區；Chocolate Lounge OXFORD位於付費區，其他甜點／餐飲依園區標示。",
     "素食需求尚未逐店確認，請勿僅依餐廳類型推定。"
   ],
-  "iosInstall": "iPhone 請使用 Safari 開啟 GitHub Pages 網址，點分享按鈕，再選加入主畫面；若有「以網頁 App 開啟」選項請開啟，最後點加入。"
+  "iosInstall": "iPhone 請使用 Safari 開啟 GitHub Pages 網址，點分享按鈕，再選加入主畫面；若有「以網頁 App 開啟」選項請開啟，最後點加入。",
+  "diningRegions": [
+    {
+      "id": "sapporo",
+      "name": "札幌地區",
+      "subtitle": "札幌車站、三井花園飯店周邊與大通",
+      "emoji": "🏙️",
+      "description": "先依料理種類瀏覽；車站步行圈與需搭車的延伸選項會在卡片上標明。"
+    },
+    {
+      "id": "shiroi",
+      "name": "白色戀人公園區",
+      "subtitle": "園內餐廳、咖啡甜點及宮之澤周邊",
+      "emoji": "🍰",
+      "description": "安排正餐與甜點休息點，園內與公園外店家分開標示。"
+    },
+    {
+      "id": "airport",
+      "name": "新千歲機場區",
+      "subtitle": "航廈內餐廳與晚間抵達備案",
+      "emoji": "✈️",
+      "description": "優先呈現航廈內可快速用餐的選擇，便利商店另列。"
+    },
+    {
+      "id": "tokyo",
+      "name": "東京品川區",
+      "subtitle": "品川站、高輪口與住宿周邊",
+      "emoji": "🚉",
+      "description": "涵蓋水族館周邊用餐及品川站附近餐廳。"
+    },
+    {
+      "id": "takino",
+      "name": "瀧野鈴蘭公園區",
+      "subtitle": "公園園區內用餐及休息",
+      "emoji": "🌲",
+      "description": "依園區餐廳與輕食分類；冬季營運資訊請以園區公告為準。"
+    }
+  ],
+  "diningCategoryOrder": [
+    "日式定食／飯類",
+    "壽司／海鮮",
+    "壽司／海鮮／爐端燒",
+    "燒肉／燒烤",
+    "燒肉／燒烤（成人備選）",
+    "咖哩／正餐",
+    "漢堡排／家庭餐",
+    "日式洋食／漢堡排",
+    "日式洋食／家庭餐",
+    "麵食／烏龍麵",
+    "麵食／蕎麥麵",
+    "麵食／拉麵",
+    "咖啡／甜點／輕食",
+    "咖啡／輕食",
+    "咖啡／甜點／家庭餐",
+    "美食廣場／多國料理",
+    "便利商店／簡餐",
+    "家庭餐廳／簡餐",
+    "其他餐飲"
+  ]
 }

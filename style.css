@@ -53,3 +53,17 @@
 .source-note{font-size:11px;color:#8a8e83;margin:6px 0}
 .source-note a{color:#687c69;text-decoration:underline}
 @media(max-width:480px){.week-hours{grid-template-columns:1fr}.food-photo{max-height:190px}}
+
+/* TRAVEL NOTE v1.7 — regional-first food guide */
+.region-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.region-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;min-height:150px;padding:15px;border:1px solid #e4e2d9;border-radius:14px;background:linear-gradient(145deg,#fff,#f2f2eb);color:#3f4c40;cursor:pointer}
+.region-card:active{transform:scale(.99)}.region-emoji{font-size:30px;margin-bottom:8px}.region-name{font-size:16px;font-weight:700}.region-sub{font-size:11px;color:#7d847b;margin-top:4px}.region-count{font-size:11px;color:#687c69;margin-top:auto;padding-top:10px;font-weight:700}
+.back-region{border:0;background:transparent;color:#687c69;font-size:13px;padding:0 8px 0 0;cursor:pointer;font-weight:700}
+.food-group{margin:18px 0 22px}.food-group h3{font-size:16px;color:#586d59;border-bottom:1px solid #e8e7df;padding-bottom:8px;margin:0 0 10px}
+.restaurant-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.restaurant-card{border:1px solid #e9e7df;border-radius:13px;overflow:hidden;background:#fff;min-width:0}
+.restaurant-visual{height:138px;background:radial-gradient(circle at 72% 28%,#fff8e8 0 13%,transparent 14%),linear-gradient(135deg,#e8ede4,#f6efe1 55%,#e9e4d8);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;color:#526653}
+.visual-emoji{font-size:52px;line-height:1.1;filter:drop-shadow(0 3px 2px #0001)}.visual-label{font-size:9px;letter-spacing:1px;color:#7c8779;margin-top:5px}.visual-brand{position:absolute;left:9px;bottom:8px;max-width:85%;font-size:10px;color:#596b59;background:#ffffffd9;border-radius:6px;padding:3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.restaurant-body{padding:11px}.restaurant-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}.restaurant-title-row h4{font-size:14px;line-height:1.45;margin:0 0 5px;color:#354437}.restaurant-food{font-size:12px;line-height:1.6;color:#4e584e;margin:9px 0}.restaurant-actions{display:flex;flex-wrap:wrap;gap:4px}.restaurant-actions .btn{font-size:10px;padding:6px 8px;margin:2px 2px 2px 0}.restaurant-body .source-note{font-size:10px;line-height:1.5;margin-top:8px}
+@media(max-width:600px){.region-grid{grid-template-columns:1fr 1fr;gap:8px}.region-card{min-height:145px;padding:11px}.region-name{font-size:14px}.region-sub{font-size:10px}.restaurant-grid{grid-template-columns:1fr 1fr;gap:8px}.restaurant-visual{height:112px}.visual-emoji{font-size:43px}.restaurant-body{padding:9px}.restaurant-title-row h4{font-size:12px}.restaurant-title-row .fav-btn{font-size:10px;padding:5px 7px}.restaurant-food{font-size:11px}}
+@media(max-width:360px){.restaurant-grid{grid-template-columns:1fr}.restaurant-visual{height:130px}}
