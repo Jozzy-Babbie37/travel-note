@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "updated": "2026-12-30",
+  "version": "2.2",
+  "updated": "冬季版｜12–2月",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
     {
@@ -143,6 +143,21 @@
         "detail": "搭乘北都交通札幌都心線／機場巴士，選擇「札幌站前」站點。飯店位於札幌站西側，從 JR 札幌站步行約 4 分鐘；下車後依實際停靠位置步行至飯店，請以當日站牌與路線地圖確認方向。",
         "url": "https://www.hokto.co.jp/en/sapporo-chitose/",
         "map": "https://www.google.com/maps/search/?api=1&query=Mitsui+Garden+Hotel+Sapporo"
+      },
+      "stationAccess": {
+        "nearestExit": "JR 札幌站 西改札口（West Ticket Gate）→ 南口（South Exit）",
+        "walk": "一般地面路線約 4 分鐘；官方地下通道替代路線並非全程地下，最後仍需走約 50 公尺並穿越路口。",
+        "steps": [
+          "從 JR 札幌站西改札口出站，往南走。",
+          "由右側手扶梯下至 B1 地下通道。",
+          "前進約 50 公尺，看到右側 Wakasaimo 店時右轉。",
+          "通過通道末端的門後直行。",
+          "看到左側 i Café 標誌後，走旁邊樓梯返回地面。",
+          "出地面後直行約 50 公尺，經過藍白色 Shinkin Central Bank 招牌。",
+          "穿越路口，飯店入口就在右側。"
+        ],
+        "mapPdf": "https://www.gardenhotels.co.jp/sapporo/pdf/print_map_sapporo_02_eng.pdf",
+        "mapTitle": "飯店官方地下通道路線圖（直接嵌入）"
       }
     },
     {
@@ -161,8 +176,8 @@
       "address": "5-2-20 Atsubetsuchuo 1 Jo, Atsubetsu-ku, Sapporo, Japan",
       "lat": 43.0358,
       "lng": 141.472,
-      "note": "由JR新札幌站步行可達；確認休館日與星象儀場次。",
-      "hours": "依官方公告；出發前確認休館日與星象儀場次",
+      "note": "JR新札幌站步行可達；室內科學互動展示與天文館，適合親子。",
+      "hours": "冬季（10月–4月）：09:30–16:30；最後入館16:00",
       "price": "依展覽／星象儀票種公告",
       "weekdayWeekend": "平日、週末及假日開放與場次可能不同，請查官方公告",
       "reservation": "星象儀及特別活動依官方規定",
@@ -170,7 +185,7 @@
       "favorite": true,
       "id": "science",
       "weeklyHours": {
-        "label": "10月–4月（冬季）",
+        "label": "冬季（10月–4月）一般開館時間",
         "days": [
           [
             "週一",
@@ -201,7 +216,7 @@
             "09:30–16:30"
           ]
         ],
-        "note": "最後入館為閉館前30分鐘。每月最後一個週二、國定假日翌日及特別休館日可能休館；12/27–1/4休館。2027/1/16（週六）預計開館。"
+        "note": "每週一、每月最後一個週二、國定假日翌日及特別休館日可能休館；最後入館為閉館前30分鐘。年末年始等特殊休館不列入本冬季一般時段。"
       },
       "hoursSource": "https://www.ssc.slp.or.jp/guide/"
     },
@@ -212,8 +227,8 @@
       "address": "moyuk SAPPORO 4F-6F, Minami 2 Jonishi 3 Chome, Sapporo, Japan",
       "lat": 43.057579,
       "lng": 141.353168,
-      "note": "大通站步行約3分鐘；平假日及季節營業時間以官方公告為準。",
-      "hours": "官方資料：10:00–22:00，最終入館21:00；可能調整",
+      "note": "大通站步行約3分鐘；室內水族館，適合雪天安排。",
+      "hours": "冬季一般營業：10:00–22:00；最後入館21:00",
       "price": "依日期票價A／B制；幼兒及兒童票依官方票價表",
       "weekdayWeekend": "全年開放為原則，臨時休館或季節調整以官網為準",
       "reservation": "可先查官方購票頁；特別活動另確認",
@@ -221,38 +236,14 @@
       "favorite": true,
       "id": "aoao",
       "weeklyHours": {
-        "label": "全年通常營業時間",
+        "label": "冬季一般營業時間",
         "days": [
           [
-            "週一",
-            "10:00–22:00"
-          ],
-          [
-            "週二",
-            "10:00–22:00"
-          ],
-          [
-            "週三",
-            "10:00–22:00"
-          ],
-          [
-            "週四",
-            "10:00–22:00"
-          ],
-          [
-            "週五",
-            "10:00–22:00"
-          ],
-          [
-            "週六",
-            "10:00–22:00"
-          ],
-          [
-            "週日",
+            "每日",
             "10:00–22:00"
           ]
         ],
-        "note": "最終入館21:00；官方表示季節或臨時維護可能調整。"
+        "note": "最後入館21:00；個別展區、活動及臨時維護可能另有安排。"
       },
       "hoursSource": "https://aoao-sapporo.blue/guide/"
     },
@@ -263,8 +254,8 @@
       "address": "247 Takino, Minami-ku, Sapporo, Hokkaido, Japan",
       "lat": 42.912,
       "lng": 141.365,
-      "note": "巴士請搭真106並確認停靠中央口；直行106不等同真106。冬季設施依雪況公告。",
-      "hours": "冬季開園時間依官方季節公告；雪上設施視天候及積雪",
+      "note": "冬季雪上活動及親子雪遊；園區範圍大，請確認欲前往區域及真106停靠站。",
+      "hours": "冬季（12月下旬–3月底）：09:00–16:00",
       "price": "冬季入園免費；特殊設施／租借依現場公告",
       "weekdayWeekend": "設施及巴士班次可能依平日、週末、假日不同",
       "reservation": "一般入園依官方公告；團體或特別活動另確認",
@@ -272,38 +263,14 @@
       "favorite": true,
       "id": "takino",
       "weeklyHours": {
-        "label": "冬季（12/23–3/31）",
+        "label": "冬季一般開園時間",
         "days": [
           [
-            "週一",
-            "09:00–16:00"
-          ],
-          [
-            "週二",
-            "09:00–16:00"
-          ],
-          [
-            "週三",
-            "09:00–16:00"
-          ],
-          [
-            "週四",
-            "09:00–16:00"
-          ],
-          [
-            "週五",
-            "09:00–16:00"
-          ],
-          [
-            "週六",
-            "09:00–16:00"
-          ],
-          [
-            "週日",
+            "每日",
             "09:00–16:00"
           ]
         ],
-        "note": "冬季期間每日開園；雪上活動與個別設施依積雪、天候及每日營運公告。"
+        "note": "冬季期間原則每日開園；雪上活動、雪橇坡道及個別設施依積雪、天候與當日營運公告。"
       },
       "hoursSource": "https://takinopark.com/tw/guide/info/"
     },
@@ -333,45 +300,21 @@
       "lat": 43.0886,
       "lng": 141.2721,
       "note": "Day 2 AOAO替代方案；地鐵東西線宮之澤站步行約7分鐘。實際開放區域及付費設施請查官方公告。",
-      "hours": "依官方公告；園區部分區域與付費設施可能不同",
+      "hours": "冬季一般營業：10:00–19:00；付費區最後入場16:30",
       "price": "園區區域／付費設施依官方票價",
       "weekdayWeekend": "平日、週末及假日營業安排可能不同，出發前確認",
       "reservation": "體驗活動依官方規定",
       "family": "親子主題園區；室內外區域依季節及天候開放",
       "favorite": true,
       "weeklyHours": {
-        "label": "園區一般營業時間",
+        "label": "冬季一般營業時間",
         "days": [
           [
-            "週一",
-            "10:00–19:00"
-          ],
-          [
-            "週二",
-            "10:00–19:00"
-          ],
-          [
-            "週三",
-            "10:00–19:00"
-          ],
-          [
-            "週四",
-            "10:00–19:00"
-          ],
-          [
-            "週五",
-            "10:00–19:00"
-          ],
-          [
-            "週六",
-            "10:00–19:00"
-          ],
-          [
-            "週日",
+            "每日",
             "10:00–19:00"
           ]
         ],
-        "note": "付費區開放10:00–17:30，最終受理16:30；免費區部分店舖時間不同。以每日公告為準。"
+        "note": "付費區與免費區營業時間不同；付費區最後入場16:30。"
       },
       "hoursSource": "https://www.shiroikoibitopark.jp/daily-report/"
     }
@@ -441,11 +384,11 @@
       "lat": 42.9128,
       "lng": 141.3658,
       "walk": "園區內；請依中央區實際位置確認步行距離",
-      "hours": "冬季餐點供應約10:30起，至公園閉園前1小時；設施營業至閉園前30分鐘。",
+      "hours": "冬季供餐時間依園區當季公告；以當日營運資訊為準",
       "price": "依現場菜單",
       "note": "位於園區東口側，非中央口旁；從中央區前往請依園內開放動線確認。",
       "source": "https://takinopark.com/",
-      "verified": "園區餐飲資訊需出發前確認",
+      "verified": "園區官方餐飲總覽；未找到獨立分店頁",
       "mainFood": "園區餐廳，供應熱食及簡餐；官方菜單依季節更換。已確認冬季營運期間，尚未取得可直接嵌入的官方主食圖片。",
       "regionId": "takino",
       "regionName": "瀧野鈴蘭公園區",
@@ -467,11 +410,11 @@
       "lat": 42.915,
       "lng": 141.365,
       "walk": "園區內；依當日開放區域及園內步行路線",
-      "hours": "依冬季營業及園區公告",
+      "hours": "冬季供餐時間依園區當季公告；以當日營運資訊為準",
       "price": "依現場菜單",
       "note": "園區內休息及簡餐選項；位於兒童之谷一帶，不保證從中央口短距離可達。",
       "source": "https://takinopark.com/",
-      "verified": "園區設施資訊需出發前確認",
+      "verified": "園區官方餐飲總覽；未找到獨立分店頁",
       "mainFood": "冬季菜單與營運情況待園區當日公告核實；不先推定固定主食。",
       "regionId": "takino",
       "regionName": "瀧野鈴蘭公園區",
@@ -493,11 +436,11 @@
       "lat": 35.6287,
       "lng": 139.7384,
       "walk": "品川站高輪口步行約2分鐘",
-      "hours": "週一、週三–週日 11:00–21:00；週二公休（店家頁面目前列示，出發前再核對）",
+      "hours": "週一、週三–週日11:00–22:00；每週二公休",
       "price": "中價位；依菜單",
-      "note": "漢堡排及日式洋食，適合想吃完整套餐的家庭。兒童餐椅及兒童餐請先向店家確認。",
+      "note": "官方公告自2026年3月起每週二公休；營業時間及臨時休業請以店鋪公告為準。",
       "source": "https://www.tsubame-grill.co.jp/storeinfo/",
-      "verified": "分店與營業資訊出發前再確認",
+      "verified": "官方店鋪索引＋官方定休日公告",
       "mainFood": "招牌漢堡排淋自製牛肉燉醬；另有和風漢堡排、德式漢堡排、奶油可樂餅及香腸。 店家頁面列示週二公休，週一及週三至週日營業。",
       "regionId": "tokyo",
       "regionName": "東京品川區",
@@ -545,7 +488,7 @@
       ],
       "address": "1 Chome-1 Kita 3 Jonishi, Chuo Ward, Sapporo, Hokkaido 001-0000, Japan",
       "walk": "札幌站南口步行約5分鐘",
-      "hours": "每日10:00–23:00",
+      "hours": "每日10:00–23:00（最後點餐22:45）",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "日式定食、烤魚、炸雞及豬肉料理；熟悉的連鎖定食選擇。",
       "note": "家庭用餐方便；有兒童菜單資訊。",
@@ -557,7 +500,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%BD%8C%E7%94%9F%E8%BB%92%20Yayoiken%20%E6%9C%AD%E5%B9%8C%E7%AB%99%E5%8D%97%E5%8F%A3%E5%BA%97%201%20Chome-1%20Kita%203%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%20001-0000%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方分店資訊",
-      "menuSource": "https://www.yayoiken.com/menu/"
+      "menuSource": "https://www.yayoiken.com/menu/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-ootoya",
@@ -570,7 +514,7 @@
       ],
       "address": "B1F, Nissei Sapporo Building, 4-1-1 Kita 3-Jo Nishi, Chuo-Ku, Sapporo, Hokkaido 060-0003, Japan",
       "walk": "札幌站步行約4–6分鐘；地下通道可達",
-      "hours": "每日10:00–22:00（最後點餐約21:30）",
+      "hours": "每日10:00–22:00（最後點餐21:30）",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "日式家常定食、烤魚、炸雞、豬排及蔬菜配菜。",
       "note": "大樓資訊列為禁菸並歡迎兒童；雨雪天可利用地下通道。",
@@ -582,7 +526,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%88%B6%E5%B1%8B%20OOTOYA%20%E6%97%A5%E7%94%9F%E6%9C%AD%E5%B9%8C%E5%A4%A7%E6%A8%93%E5%BA%97%20B1F%2C%20Nissei%20Sapporo%20Building%2C%204-1-1%20Kita%203-Jo%20Nishi%2C%20Chuo-Ku%2C%20Sapporo%2C%20Hokkaido%20060-0003%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方分店資訊",
-      "menuSource": "https://www.ootoya.com/menu/"
+      "menuSource": "https://www.ootoya.com/menu/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-hanamaru",
@@ -595,10 +540,10 @@
       ],
       "address": "Stellar Place Center 6F, Kita 5 Jonishi 2 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站直結",
-      "hours": "每日11:00–22:00（最後點餐約21:30；依設施公告）",
+      "hours": "每日11:00–22:00（最後點餐21:30）；現場取號候位，不接受座位預約",
       "price": "約¥2,000–¥3,000／人",
       "mainFood": "北海道新鮮魚貨、季節握壽司及海鮮品項。",
-      "note": "北海道季節魚貨與握壽司。官方頁面提醒：熱門時段可能提前結束受理，且不接受座位預約。",
+      "note": "JR Tower Stellar Place 6F；現場發券機取號，不接受座位預約；人潮較多時可能提早停止受理。",
       "source": "https://www.sushi-hanamaru.com/store/details/s03.html",
       "regionId": "sapporo",
       "regionName": "札幌地區",
@@ -607,7 +552,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E5%AE%A4%E8%8A%B1%E3%81%BE%E3%82%8B%20Nemuro%20Hanamaru%20JR%20Tower%20Stellar%20Place%E5%BA%97%20Stellar%20Place%20Center%206F%2C%20Kita%205%20Jonishi%202%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方分店資訊",
-      "menuSource": "https://www.sushi-hanamaru.com/menu/"
+      "menuSource": "https://www.sushi-hanamaru.com/menu/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-kura",
@@ -619,8 +565,8 @@
         "親子連鎖餐廳"
       ],
       "address": "B Town 2F, LaSora Sapporo, 1-1-1 Higashisapporo 3 Jo, Shiroishi Ward, Sapporo, Hokkaido, Japan",
-      "walk": "非札幌站步行圈；搭地鐵東西線至東札幌站再步行",
-      "hours": "週一至週五11:00–23:00；週末10:20–23:00（依分店公告）",
+      "walk": "需搭車前往；不在三井花園飯店札幌步行圈",
+      "hours": "平日11:00–23:00；週末／假日10:20–23:00；閉店前30分鐘停止入店",
       "price": "依盤色及菜單；平價連鎖迴轉壽司",
       "mainFood": "熟悉的迴轉壽司、炸物、麵食及甜點。",
       "note": "札幌市內有分店，但不在飯店步行範圍；安排東札幌一帶行程時再前往。",
@@ -632,7 +578,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8%20Kura%20Sushi%20LaSora%E6%9C%AD%E5%B9%8C%E5%BA%97%20B%20Town%202F%2C%20LaSora%20Sapporo%2C%201-1-1%20Higashisapporo%203%20Jo%2C%20Shiroishi%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方分店資訊",
-      "menuSource": "https://www.kurasushi.co.jp/menu/"
+      "menuSource": "https://www.kurasushi.co.jp/menu/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-tamura",
@@ -645,18 +592,19 @@
       ],
       "address": "3F, Sapporo Mitsui JP Building, 4-1 Kita 2 Jonishi, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站地下通道可達",
-      "hours": "午餐11:00–14:30；晚餐17:00–22:00",
+      "hours": "午餐11:00–14:30（LO14:00）；晚餐17:00–22:00（LO21:30）",
       "price": "中高價位；晚餐較高",
       "mainFood": "北海道和牛燒肉、牛舌及多人分享套餐。",
       "note": "保留為燒烤首選之一；兒童可入店，較適合想吃一頓正式燒肉時。",
-      "source": "https://www.akarengaterrace.jp/",
+      "source": "https://fmc-tamura.co.jp/akatera/company/",
       "regionId": "sapporo",
       "regionName": "札幌地區",
       "foodGroup": "燒肉／燒烤",
       "foodEmoji": "🥩",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=YAKINIKU%20BAR%20TAMURA%20%E8%B5%A4%E3%82%8C%E3%82%93%E3%81%8CTerrace%E5%BA%97%203F%2C%20Sapporo%20Mitsui%20JP%20Building%2C%204-1%20Kita%202%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "官方資訊／菜單"
+      "sourceLabel": "官方資訊／菜單",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-ippin",
@@ -669,7 +617,7 @@
       ],
       "address": "Stellar Place Center 6F, Kita 5 Jonishi 3 Chome, Chuo Ward, Sapporo, Hokkaido 060-0005, Japan",
       "walk": "札幌站直結",
-      "hours": "每日11:00–22:00",
+      "hours": "每日11:00–22:00（最後點餐21:30）",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "十勝風炭烤豬肉丼，另有湯品及配菜。",
       "note": "菜色單純、出餐直接，適合想吃肉類丼飯的家庭。",
@@ -679,7 +627,9 @@
       "foodEmoji": "🍱",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%8D%81%E5%8B%9D%E8%B1%9A%E4%B8%BC%E3%81%84%E3%81%A3%E3%81%B4%E3%82%93%20Tokachi%20Butadon%20Ippin%20Stellar%20Place%E5%BA%97%20Stellar%20Place%20Center%206F%2C%20Kita%205%20Jonishi%203%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0005%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://butadon-ippin.com/restaurant/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-en-udon",
@@ -716,7 +666,7 @@
       ],
       "address": "2F, Sapporo TR Building, 2 Chome Kita 4 Jonishi, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站步行約數分鐘",
-      "hours": "平日16:00–23:30；週末13:00–23:30",
+      "hours": "冬季營業時間待以分店官方公告確認",
       "price": "平價至中價位",
       "mainFood": "鹽味成吉思汗、內臟燒肉及牛舌。",
       "note": "雖保留原先推薦，但店家資訊列有未滿20歲不得入店及吸菸規定，請勿帶孩子前往；僅列成人備選。",
@@ -726,7 +676,8 @@
       "foodEmoji": "🥩",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E9%85%92%E5%A0%B4%E9%A2%A8%E5%9C%9F%20%E6%9C%AD%E5%B9%8C%E7%AB%99%E5%89%8D%E5%BA%97%202F%2C%20Sapporo%20TR%20Building%2C%202%20Chome%20Kita%204%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "店家資訊待補",
+      "verified": "分店官方資訊待補；目前不列固定冬季營業時段"
     },
     {
       "id": "sapporo-kineya",
@@ -739,7 +690,7 @@
       ],
       "address": "APIA B1F, Kita 5 Jonishi 4 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站地下街直結",
-      "hours": "每日11:00–21:30（最後點餐約21:00）",
+      "hours": "冬季一般營業時間依 APIA 店鋪公告",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "烏龍麵、蕎麥麵、天婦羅及丼飯套餐。",
       "note": "兒童可入店；下雪天不必走到地面。",
@@ -750,7 +701,8 @@
       "foodEmoji": "🍜",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B5%E5%B1%8B%20Kineya%20%E6%9C%AD%E5%B9%8CAPIA%E5%BA%97%20APIA%20B1F%2C%20Kita%205%20Jonishi%204%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "官方資訊／菜單"
+      "sourceLabel": "官方資訊／菜單",
+      "verified": "品牌官方入口；分店時間待以 APIA 商場店鋪目錄複核"
     },
     {
       "id": "sapporo-yagumo",
@@ -763,7 +715,7 @@
       ],
       "address": "Stellar Place 6F, Kita 5 Jonishi 4 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站直結",
-      "hours": "每日11:00–22:00",
+      "hours": "每日11:00–22:00（最後點餐21:20）",
       "price": "約¥1,000–¥2,000／人",
       "mainFood": "蕎麥麵、天婦羅及日式套餐。",
       "note": "適合想吃清爽麵食或天婦羅的家庭。",
@@ -773,7 +725,9 @@
       "foodEmoji": "🍜",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E3%81%B7%E3%82%89%E3%81%A8%E3%81%9D%E3%81%B0%20%E5%85%AB%E9%9B%B2%20Yagumo%20Stellar%20Place%E5%BA%97%20Stellar%20Place%206F%2C%20Kita%205%20Jonishi%204%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://www.goma-soba.jp/shop/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-minoru",
@@ -796,7 +750,9 @@
       "foodEmoji": "🍽️",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%AE%E3%82%8B%E3%83%80%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%20Minoru%20Dining%20Stellar%20Place%20Center%206F%2C%20Kita%205%20Jonishi%203%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://www.minoriminoru.jp/sappolo/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-yutori",
@@ -809,7 +765,7 @@
       ],
       "address": "Daimaru Sapporo 5F, Kita 5 Jonishi 4 Chome, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站直結",
-      "hours": "每日10:00–20:00",
+      "hours": "每日10:00–20:00（最後點餐19:00）；10:00–11:00僅供應甜點與飲品",
       "price": "中價位",
       "mainFood": "家常風格套餐、季節甜點及飲品。",
       "note": "有兒童餐、嬰兒椅及推車友善資訊，適合想坐下來慢慢吃的家庭。",
@@ -819,7 +775,9 @@
       "foodEmoji": "🍰",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%86%E3%81%A8%E3%82%8A%E3%81%AE%E7%A9%BA%E9%96%93%20Yutori%20no%20Kukan%20%E5%A4%A7%E4%B8%B8%E6%9C%AD%E5%B9%8C%E5%BA%97%20Daimaru%20Sapporo%205F%2C%20Kita%205%20Jonishi%204%20Chome%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://daimaru.co.jp/sapporo/restaurant/sp-k-03.html",
+      "verified": "大丸官方店鋪頁"
     },
     {
       "id": "sapporo-shiki-hanamaru",
@@ -833,11 +791,11 @@
       ],
       "address": "B1F, NCO Sapporo, 1-2-6 Kita 7 Jonishi, Kita Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站北口步行約2分鐘；地鐵出口直結",
-      "hours": "平日午餐11:00–15:00、晚餐17:00起；週末時段不同",
+      "hours": "平日午晚餐、週末連續營業；依官方分店頁分日顯示",
       "price": "午餐約¥1,000–¥2,000；晚餐較高",
       "mainFood": "花丸壽司、炭火爐端燒、干物及海鮮小菜。",
       "note": "最接近「壽司＋濱燒／爐端燒」的選擇；店家資訊列有兒童可入店、兒童餐及可預約座位。",
-      "source": "https://www.sushi-hanamaru.com/store/details/s14.html?p=b#store",
+      "source": "https://www.sushi-hanamaru.com/store/details/s14.html",
       "regionId": "sapporo",
       "regionName": "札幌地區",
       "foodGroup": "壽司／海鮮／爐端燒",
@@ -845,7 +803,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E5%8F%B8%E3%81%A8%E7%82%89%E7%AB%AF%E7%84%BC%20%E5%9B%9B%E5%AD%A3%E8%8A%B1%E3%81%BE%E3%82%8B%20%E5%8C%97%E5%8F%A3%E5%BA%97%20B1F%2C%20NCO%20Sapporo%2C%201-2-6%20Kita%207%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方分店資訊",
-      "menuSource": "https://www.sushi-hanamaru.com/menu/"
+      "menuSource": "https://www.sushi-hanamaru.com/menu/",
+      "verified": "官方分店頁"
     },
     {
       "id": "sapporo-umihe",
@@ -858,7 +817,7 @@
       ],
       "address": "1F, Asty 45, 5 Chome Kita 4 Jonishi, Chuo Ward, Sapporo, Hokkaido, Japan",
       "walk": "札幌站地下通道可達",
-      "hours": "平日約16:00起；週末有午餐時段，晚間營業至深夜",
+      "hours": "週一至週四及週日11:30–23:00；週五、週六11:30–24:00",
       "price": "中價位",
       "mainFood": "北海道海鮮、刺身、烤物及其他日式料理。",
       "note": "海鮮居酒屋型態，適合大人想吃海鮮、孩子也需要其他熟食選項時；入店前確認座位及當日營業時間。",
@@ -868,7 +827,9 @@
       "foodEmoji": "🍣",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E3%81%B8%20ASTY%E5%BA%97%201F%2C%20Asty%2045%2C%205%20Chome%20Kita%204%20Jonishi%2C%20Chuo%20Ward%2C%20Sapporo%2C%20Hokkaido%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://map.cw-dining.co.jp/umi-he/detail/32002/",
+      "verified": "官方分店頁"
     },
     {
       "id": "shiroi-entrepot",
@@ -881,7 +842,7 @@
       ],
       "address": "2 Chome-11-36 Miyanosawa 2 Jo, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan",
       "walk": "園區內",
-      "hours": "11:00–15:00（最後點餐14:30）",
+      "hours": "冬季一般營業11:00–15:00（最後點餐14:30）",
       "price": "約¥1,200–¥1,800；兒童餐約¥700",
       "mainFood": "湯咖哩、雞肉咖哩、牛筋咖哩及兒童餐。",
       "note": "適合安排公園行程中的正餐；不接受座位預約。",
@@ -893,7 +854,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%81%82%E3%82%93%E3%81%A8%E3%82%8B%E3%81%BD%E3%83%BC%20ENTREPOT%202%20Chome-11-36%20Miyanosawa%202%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0052%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方餐廳／菜單",
-      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/entrepot/"
+      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+      "verified": "白色戀人公園官方店鋪頁"
     },
     {
       "id": "shiroi-butlers",
@@ -907,7 +869,7 @@
       ],
       "address": "2 Chome-11-36 Miyanosawa 2 Jo, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan",
       "walk": "園區內",
-      "hours": "10:00–18:30（餐點最後點餐17:00；飲品18:00）",
+      "hours": "冬季一般營業10:00–18:30；餐點最後點餐17:00",
       "price": "約¥500–¥1,500",
       "mainFood": "白色戀人霜淇淋、巧克力飲品、義大利麵及輕食；有兒童餐。",
       "note": "非常適合逛園區途中坐下來休息、補充體力；位於免費區。",
@@ -919,7 +881,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%90%E3%83%88%E3%83%A9%E3%83%BC%E3%82%BA%E3%83%AF%E3%83%BC%E3%83%95%20Cafe%20BUTLERS%20WHARF%202%20Chome-11-36%20Miyanosawa%202%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0052%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方餐廳／菜單",
-      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/"
+      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/",
+      "verified": "白色戀人公園官方餐廳頁"
     },
     {
       "id": "shiroi-oxford",
@@ -932,7 +895,7 @@
       ],
       "address": "2 Chome-11-36 Miyanosawa 2 Jo, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan",
       "walk": "園區內；位於付費區",
-      "hours": "10:00–17:30（最後點餐17:00）",
+      "hours": "冬季一般營業10:00–17:30；最後點餐17:00",
       "price": "約¥1,200–¥3,700",
       "mainFood": "白色戀人聖代、巧克力飲品、鬆餅及蛋糕甜點。",
       "note": "最推薦的坐下來休息甜點店之一；進入所在區域可能需購買付費區門票。",
@@ -944,7 +907,8 @@
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8%E3%83%BB%E3%82%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%89%20Chocolate%20Lounge%20OXFORD%202%20Chome-11-36%20Miyanosawa%202%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0052%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
       "sourceLabel": "官方餐廳／菜單",
-      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/"
+      "menuSource": "https://www.shiroikoibitopark.jp/restaurant/",
+      "verified": "白色戀人公園官方餐廳頁"
     },
     {
       "id": "shiroi-fireburg",
@@ -957,7 +921,7 @@
       ],
       "address": "2 Chome-3-1 Miyanosawa 1 Jo, Nishi Ward, Sapporo, Hokkaido 063-0051, Japan",
       "walk": "公園外步行可達，靠近宮之澤站",
-      "hours": "每日11:00–21:00",
+      "hours": "每日11:00–21:30",
       "price": "約¥1,000–¥2,000",
       "mainFood": "鐵板漢堡排、炸雞及咖哩套餐。",
       "note": "公園外較完整的正餐選擇，適合想吃熱食套餐的家庭。",
@@ -967,7 +931,9 @@
       "foodEmoji": "🍽️",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%82%A1%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%90%E3%83%BC%E3%82%B0%20FireBurg%20%E5%AE%AE%E4%B9%8B%E6%BE%A4%E5%BA%97%202%20Chome-3-1%20Miyanosawa%201%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0051%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://www.fire-burg.com/shop/miyanosawa/",
+      "verified": "官方分店頁"
     },
     {
       "id": "shiroi-ichimaru",
@@ -980,7 +946,7 @@
       ],
       "address": "21 Chome-1-20 Nishimachiminami, Nishi Ward, Sapporo, Hokkaido 063-0062, Japan",
       "walk": "公園外；建議搭車或步行前先確認路線",
-      "hours": "午餐11:00–15:45；晚餐17:00–23:45（週末時段不同）",
+      "hours": "平日11:00–16:00（LO15:45）、17:00–24:00（LO23:45）；週末假日11:00–24:00（LO23:45）",
       "price": "約¥1,000–¥2,000",
       "mainFood": "札幌味噌拉麵及叉燒拉麵。",
       "note": "想吃札幌風味拉麵時可選；距離公園不如園內咖啡店方便。",
@@ -990,7 +956,9 @@
       "foodEmoji": "🍜",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%E5%9B%9B%E4%BB%A3%E7%9B%AE%E3%81%84%E3%81%A1%E3%81%BE%E3%82%8B%20Ichimaru%2021%20Chome-1-20%20Nishimachiminami%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0062%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "source": "https://sapporo-ichimaru.com/miyanosawa.html",
+      "verified": "官方分店頁"
     },
     {
       "id": "shiroi-route148",
@@ -1004,7 +972,7 @@
       ],
       "address": "1 Chome-4-3 Miyanosawa 1 Jo, Nishi Ward, Sapporo, Hokkaido 063-0051, Japan",
       "walk": "公園外、宮之澤站周邊；可作前後順遊",
-      "hours": "每日10:00–17:00",
+      "hours": "冬季營業時間待確認，建議出發前查店家最新公告",
       "price": "依甜點及飲品品項",
       "mainFood": "ISHIYA相關甜點、冰淇淋及咖啡飲品。",
       "note": "適合離開公園後再補一份甜點；位置靠近宮之澤站，不在公園園區內。",
@@ -1014,7 +982,8 @@
       "foodEmoji": "🍰",
       "mapsPhotos": "https://www.google.com/maps/search/?api=1&query=Route148%EF%BC%88%E3%83%AB%E3%83%BC%E3%83%88%E3%82%A4%E3%82%B7%E3%83%A4%EF%BC%89%E8%A5%BF%E3%81%AE%E7%94%BA%E3%81%84%E3%81%93%E3%81%84%E3%81%AE%E9%A7%85%201%20Chome-4-3%20Miyanosawa%201%20Jo%2C%20Nishi%20Ward%2C%20Sapporo%2C%20Hokkaido%20063-0051%2C%20Japan",
       "officialPhotoStatus": "未取得可確認授權的獨立圖片檔；以官方菜單／資訊頁作為圖片入口",
-      "sourceLabel": "Google Maps 店家資訊"
+      "sourceLabel": "Google Maps 店家資訊",
+      "verified": "園區周邊店家；尚未找到可核對的官方分店頁"
     },
     {
       "id": "airport-yoshinoya",
@@ -1022,12 +991,12 @@
       "area": "新千歲機場國內線1F",
       "address": "New Chitose Airport Domestic Terminal 1F, Bibi, Chitose, Hokkaido, Japan",
       "walk": "國內線航廈內",
-      "hours": "08:00–21:00（最後點餐20:00；以機場公告為準）",
+      "hours": "機場店舖時間依新千歲機場官方目錄；最後點餐時間以店舖公告為準",
       "price": "依現場菜單",
       "note": "牛肉飯、外帶便當；適合需要快速用餐的情況。",
       "mainFood": "牛丼、外帶便當",
       "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/205/",
-      "verified": "新千歲機場官方店鋪頁",
+      "verified": "機場官方店鋪頁",
       "category": [
         "日式定食／飯類"
       ],
@@ -1045,12 +1014,12 @@
       "area": "新千歲機場國內線3F",
       "address": "New Chitose Airport Domestic Terminal 3F, Bibi, Chitose, Hokkaido, Japan",
       "walk": "國內線航廈內",
-      "hours": "09:00–21:00（各店最後點餐時間可能不同）",
+      "hours": "各拉麵店營業時間不同；以新千歲機場官方店鋪目錄為準",
       "price": "依各店菜單",
       "note": "集合多家北海道拉麵店，可依湯頭與配料選擇。",
       "mainFood": "味噌拉麵、鹽味拉麵及北海道特色拉麵",
       "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/eat/",
-      "verified": "新千歲機場官方餐廳目錄",
+      "verified": "機場官方餐飲目錄",
       "category": [
         "拉麵／麵食"
       ],
@@ -1068,12 +1037,12 @@
       "area": "新千歲機場國內線3F",
       "address": "New Chitose Airport Domestic Terminal 3F, Bibi, Chitose, Hokkaido, Japan",
       "walk": "國內線航廈內",
-      "hours": "平日10:00–21:00；週末9:00–21:00（最後點餐20:30）",
+      "hours": "依新千歲機場官方店鋪目錄顯示；最後點餐以店舖公告為準",
       "price": "依現場菜單",
       "note": "札幌鹽味拉麵及味噌拉麵。",
       "mainFood": "招牌札幌鹽味拉麵、味噌拉麵",
       "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/273/",
-      "verified": "新千歲機場官方店鋪頁",
+      "verified": "機場官方店鋪頁",
       "category": [
         "拉麵／麵食"
       ],
@@ -1096,7 +1065,7 @@
       "note": "晚間抵達時可作為便利商店備案；非餐廳。",
       "mainFood": "飯糰、三明治、便當及飲料等便利商店商品",
       "source": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/",
-      "verified": "新千歲機場官方店鋪目錄",
+      "verified": "機場官方店鋪目錄",
       "category": [
         "便利商店／簡餐"
       ],
@@ -1135,7 +1104,7 @@
   "timetables": {
     "takinoOutbound": {
       "title": "真106 去程｜真駒內站 2號乘車處",
-      "validity": "冬季時刻表自2026-12-23起；週末／假日欄適用週日行程。出發前請再查官方即時公告。",
+      "validity": "冬季巴士班表；此處列出週末／假日可停靠中央口的真106班次。平日班次不同，請以公園官方冬季交通頁為準。",
       "weekend": [
         {
           "hour": "08",
@@ -1237,14 +1206,14 @@
           ]
         }
       ],
-      "note": "公園官方時刻表以東口發車時間列示；中央口約晚1分鐘通過。週末／假日15:10及16:10班次，中央口約15:11及16:11。"
+      "note": "公園官方時刻表以東口發車時間列示；中央口約晚1分鐘通過。此處列週末／假日班次。"
     },
     "takinoOfficial": "https://takinopark.com/tw/access/?access_season=winter",
-    "takinoNavitime": "https://transfer.navitime.biz/chuo-bus/pc/diagram/BusDiagram?course=0005600621&date=2026-12-23&orvCode=00301384&stopNo=1",
+    "takinoNavitime": "https://transfer.navitime.biz/chuo-bus/pc/diagram/BusDiagram?course=0005600621&orvCode=00301384&stopNo=1",
     "mercureShuttle": "https://docs.google.com/presentation/d/1yjXuoqyWZZKoxoYgEKBMha-UrzCm-fvjZJ_GjrEjwaA/htmlpresent",
     "mercureAccess": "https://www.mercure-tokyo-haneda-airport.com/en/access/",
     "mercureShuttleNote": "飯店官方網站提供免費機場接駁巴士時刻表；班車不可預約，可能滿座。此行程搭乘前請再次確認接駁時刻及羽田航廈停靠點。",
-    "displayNote": "週末／假日參考班次；時刻表可能因季節調整，請出發前查官方公告。"
+    "displayNote": "冬季週末／假日參考班次；平日班次不同，且真106與直行106停靠站不同。出發前以公園官方冬季交通頁及中央巴士公告為準。"
   },
   "diningPending": [
     "札幌站周邊清單分為步行可達、車站商場內及需搭地鐵延伸選項；Kura Sushi LaSora店不在飯店步行圈。",
@@ -1365,38 +1334,6 @@
         "detail": "可在 App 選擇 Taxi；上車點依 App 指示，不等同計程車排班處。"
       }
     ],
-    "snowSteps": [
-      {
-        "title": "先確認整體交通",
-        "detail": "先查札幌市大雪資訊，再分別確認 JR、地下鐵、機場巴士及高速公路狀況。不同交通方式的停駛／恢復時間可能不同。",
-        "url": "https://www.city.sapporo.jp/kikikanri/torikumi/yukitaisaku.html",
-        "icon": "🌨️"
-      },
-      {
-        "title": "新千歲機場 → 札幌：JR 快速 Airport",
-        "detail": "正常情況約 37 分鐘。暴雪時可能減班、延誤或停駛，出發前查 JR 北海道運行資訊。",
-        "url": "https://www.jrhokkaido.co.jp/",
-        "icon": "🚆"
-      },
-      {
-        "title": "新千歲機場 → 大谷地 → 大通",
-        "detail": "查詢北都交通／北海道中央巴士大谷地線是否實際發車；若抵達大谷地，再確認地下鐵東西線運行狀況。此為可查詢的替代方案，不保證暴雪時有車。",
-        "url": "https://www.hokto.co.jp/en/oyachi-chitose/",
-        "icon": "🚌"
-      },
-      {
-        "title": "札幌市區：地下鐵＋地下街",
-        "detail": "JR 或公車不穩定時，若地下鐵正常，優先使用地下鐵及地下街，減少雪地步行；仍須查當日運行公告。",
-        "url": "https://www.city.sapporo.jp/st/",
-        "icon": "🚇"
-      },
-      {
-        "title": "多種交通同時受阻",
-        "detail": "先留在航廈、車站或飯店等室內場所；聯絡航空公司及住宿方，確認改票、延住或後續安排，不要帶孩子在戶外反覆轉乘。",
-        "url": "https://www.new-chitose-airport.jp/en/",
-        "icon": "🚕"
-      }
-    ],
     "officialLinks": [
       {
         "name": "JR 北海道｜列車運行資訊",
@@ -1404,7 +1341,7 @@
       },
       {
         "name": "北都交通｜機場巴士／大谷地線",
-        "url": "https://www.hokto.co.jp/en/airport/"
+        "url": "https://www.hokto.co.jp/en/oyachi-chitose/"
       },
       {
         "name": "北海道中央巴士｜官方網站",
@@ -1495,7 +1432,7 @@
         "name": "namco 札幌 Factory 店",
         "area": "札幌 Factory",
         "type": "室內遊戲中心",
-        "note": "札幌 Factory 1條館 2F；有遊戲機台及夾娃娃機，適合與商場、餐飲及室內活動一起安排。官方一般營業時間 10:00–21:00；12/31、1/1 休業。",
+        "note": "札幌 Factory 1條館 2F；有遊戲機台及夾娃娃機，適合與商場、餐飲及室內活動一起安排。一般冬季營業時間參考10:00–21:00；本版不列單日年末年始特例。",
         "url": "https://bandainamco-am.co.jp/game_center/loc/sapporofactory/"
       }
     ],

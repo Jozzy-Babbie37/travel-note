@@ -13,7 +13,7 @@ function favButton(id){return `<button class="fav-btn ${isFav(id)?'saved':''}" d
 function detailBlock(x){let wh=x.weeklyHours||{};if(x.id==='aqua')return `<p class="food-description">${esc(x.hours)}</p>`;return `<div class="detail-grid"><div><small>開放時間</small>${esc(x.hours||'依官方公告')}</div><div><small>票價</small>${esc(x.price||'依官方公告')}</div><div><small>預約</small>${esc(x.reservation||'依官方規定')}</div><div><small>親子提醒</small>${esc(x.family||x.note||'')}</div></div>${wh.days?`<h4>一週營業時間｜${esc(wh.label||'')}</h4><div class="week-hours">${wh.days.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div><p class="muted">${esc(wh.note||'')}</p><p class="source-note">營業時間來源：<a href="${esc(x.hoursSource||'#')}" target="_blank" rel="noopener">官方營業資訊</a></p>`:''}` }
 function render(){let h='';
 if(page==='itinerary')h=D.days.map(d=>card(`${d.date}｜${d.title}`,d.events.map(e=>`<div class="item"><span class="tag">${esc(e.time)}</span><strong>${esc(e.title)}</strong><div class="muted">${esc(e.detail)}</div></div>`).join(''))).join('');
-if(page==='hotels')h=card('住宿資訊',D.hotels.map(x=>`<div class="item"><strong>${esc(x.name)}</strong><span class="tag">${esc(x.area)}</span><div class="muted">${esc(x.address)}</div>${x.airportBus?`<div class="hotel-bus-note"><b>🚌 新千歲機場巴士最近下車點</b><strong>${esc(x.airportBus.stop)}</strong><p>${esc(x.airportBus.detail)}</p>${btn(x.airportBus.url,'巴士官方路線／站點')} ${btn(x.airportBus.map,'飯店地圖')}</div>`:''}${btn(mapLink(x),'開啟地圖')} <button class="copy-btn" data-copy="${esc(x.address)}">複製地址</button></div>`).join(''));
+if(page==='hotels')h=card('住宿資訊',D.hotels.map(x=>`<div class="item hotel-item"><strong>${esc(x.name)}</strong><span class="tag">${esc(x.area)}</span><div class="muted">${esc(x.address)}</div>${x.stationAccess?`<div class="hotel-access-panel"><h3>🚉 最近的札幌站出口</h3><strong>${esc(x.stationAccess.nearestExit)}</strong><p>${esc(x.stationAccess.walk)}</p><h4>❄️ 雪天地下通道走法</h4><ol class="hotel-route-steps">${x.stationAccess.steps.map(t=>`<li>${esc(t)}</li>`).join('')}</ol><h4>飯店官方地下通道路線圖</h4><div class="hotel-map-embed"><iframe title="Mitsui Garden Hotel Sapporo 官方地下通道路線圖" src="${esc(x.stationAccess.mapPdf)}#toolbar=0&navpanes=0&scrollbar=0" loading="lazy"></iframe></div><p class="source-note">官方 PDF 直接嵌入頁面；若手機瀏覽器不支援內嵌 PDF，請改用系統 PDF 檢視器開啟。</p></div>`:''}${x.airportBus?`<div class="hotel-bus-note"><b>🚌 新千歲機場巴士最近下車點</b><strong>${esc(x.airportBus.stop)}</strong><p>${esc(x.airportBus.detail)}</p>${btn(x.airportBus.url,'巴士官方路線／站點')} ${btn(x.airportBus.map,'飯店地圖')}</div>`:''}${btn(mapLink(x),'開啟地圖')} <button class="copy-btn" data-copy="${esc(x.address)}">複製地址</button></div>`).join(''));
 if(page==='attractions')h=card('景點收藏｜資訊直接呈現・★ 可加入收藏',`<p class="muted">不用逐一點入景點；開放時間、票價、親子資訊及導航入口直接整理在色塊卡片中。</p><div class="attraction-grid">${D.attractions.map(x=>{const icons={science:'🔬',aoao:'🐧',takino:'❄️',aqua:'🐠',shiroi:'🍫'};const tones={science:'blue',aoao:'aqua',takino:'snow',aqua:'ocean',shiroi:'cream'};return `<article class="attraction-card tone-${tones[x.id]||'green'}"><div class="attraction-banner"><span class="attraction-icon">${icons[x.id]||'📍'}</span><div><span class="attraction-area">${esc(x.area)}</span><h3>${esc(x.name)}</h3><span class="tag">${esc(x.type)}</span></div>${favButton(x.id||x.name)}</div><div class="attraction-content"><div class="attraction-highlight"><small>景點特色</small><p>${esc(x.note||'親子景點')}</p></div>${x.id==='aqua'?`<div class="attraction-info accent"><small>入場資訊</small><strong>${esc(x.hours)}</strong></div>`:`<div class="attraction-facts"><div><small>開放時間</small><strong>${esc(x.hours||'依官方公告')}</strong></div><div><small>票價</small><strong>${esc(x.price||'依官方公告')}</strong></div><div><small>預約方式</small><strong>${esc(x.reservation||'依官方規定')}</strong></div><div><small>親子資訊</small><strong>${esc(x.family||'請參考官方資訊')}</strong></div></div>${x.weeklyHours?.days?`<div class="attraction-hours"><small>${esc(x.weeklyHours.label||'每週開放時間')}</small><div class="hours-pills">${x.weeklyHours.days.map(r=>`<span><b>${esc(r[0])}</b>${esc(r[1])}</span>`).join('')}</div></div>`:''}`}<div class="attraction-address"><small>地址</small>${esc(x.address||'')}</div><div class="attraction-actions">${btn(mapLink(x),'Google Maps 導航')}${x.hoursSource?btn(x.hoursSource,'官方資訊'):''}<button class="copy-btn" data-copy="${esc(x.address||'')}">複製地址</button></div></div></article>`}).join('')}</div>`);
 if(page==='dining'){
  if(!diningRegion){
@@ -46,8 +46,7 @@ if(page==='emergency'){
      const flowIcons=['🌨️','🚆','🚌','🚇','🚕'];
      const flowNames=['確認整體交通','確認 JR','確認機場巴士','確認地下鐵','最後評估計程車'];
      const flow=`<div class="snow-flow">${flowNames.map((n,i)=>`<div class="snow-flow-step"><span>${flowIcons[i]}</span><strong>${n}</strong></div>${i<flowNames.length-1?'<div class="flow-arrow">↓</div>':''}`).join('')}</div>`;
-     const details=E.snowSteps.map((x,i)=>`<div class="emergency-step"><span class="step-no">${i+1}</span><div><strong>${esc(x.title)}</strong><p>${esc(x.detail)}</p></div></div>`).join('');
-     h=card('❄️ 暴雪交通應變',`${back}<p class="muted">依序確認交通方式；前一種交通停駛，再往下一種備案確認。</p>${flow}<div class="notice-box compact-warning">⚠️ JR 停駛不代表巴士一定有車；高速公路封閉時，機場巴士也可能停駛。</div><h3>各步驟說明</h3>${details}<div class="notice-box">若多種交通同時受阻，先留在機場、車站或飯店等室內場所，聯絡航空公司與住宿方確認後續安排。</div><h3>交通公司官方查詢</h3><div class="emergency-links">${listLinks(E.officialLinks)}</div>`,'snow');
+     h=card('❄️ 暴雪交通應變',`${back}${flow}<div class="notice-box compact-warning">⚠️ JR 停駛不代表巴士一定有車；高速公路封閉時，機場巴士也可能停駛。</div><h3>交通公司官方查詢</h3><div class="emergency-links">${listLinks(E.officialLinks)}</div>`,'snow');
    }else if(emergencyModule==='indoor'){
      h=card('🕹️ 室內親子備案',`${back}<p class="muted">依所在區域選擇就近地點，新增室內遊戲中心與親子遊戲設施。</p><div class="indoor-grid">${E.indoor.map(x=>`<article class="indoor-card"><div class="indoor-top"><span>📍 ${esc(x.area)}</span><b>${esc(x.type)}</b></div><h3>${esc(x.name)}</h3><p>${esc(x.note)}</p>${link(x.url,'官方網站')}</article>`).join('')}</div>`,'indoor');
    }else if(emergencyModule==='taxi'){
@@ -63,20 +62,20 @@ $('#content').innerHTML=h;
 
 // Delegate region navigation after content is rendered. Binding before innerHTML
 // replacement caused the region cards to look clickable but do nothing.
-$('#content').onclick=e=>{
- const regionButton=e.target.closest('[data-region]');
- if(regionButton){diningRegion=regionButton.dataset.region;render();return;}
- const emergencyButton=e.target.closest('[data-emodule]');
- if(emergencyButton){emergencyModule=emergencyButton.dataset.emodule;render();return;}
- if(e.target.closest('#backEmergency')){emergencyModule=null;render();return;}
- if(e.target.closest('#backRegions')){diningRegion=null;render();return;}
-};
-
 document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>toggleFav(b.dataset.fav));
 document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='已複製'}catch(e){b.textContent='請手動複製'}});
 document.querySelectorAll('[data-pack]').forEach(b=>b.onchange=()=>localStorage.setItem('tn-pack-'+b.dataset.pack,b.checked?'1':'0'));
 }
-$('#nav').addEventListener('click',e=>{const p=e.target.dataset.page;if(!p)return;page=p;if(page!=='dining')diningRegion=null;if(page!=='emergency')emergencyModule=null;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b===e.target));render()});
+// Use stable delegated handlers so module tabs remain clickable after every re-render.
+document.addEventListener('click',e=>{
+ const regionButton=e.target.closest('#content [data-region]');
+ if(regionButton){e.preventDefault();diningRegion=regionButton.dataset.region;render();return;}
+ const emergencyButton=e.target.closest('#content button[data-emodule]');
+ if(emergencyButton){e.preventDefault();emergencyModule=emergencyButton.dataset.emodule;render();return;}
+ if(e.target.closest('#content #backEmergency')){e.preventDefault();emergencyModule=null;render();return;}
+ if(e.target.closest('#content #backRegions')){e.preventDefault();diningRegion=null;render();return;}
+});
+$('#nav').addEventListener('click',e=>{const b=e.target.closest('button[data-page]');if(!b)return;const p=b.dataset.page;page=p;if(page!=='dining')diningRegion=null;if(page!=='emergency')emergencyModule=null;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));render()});
 $('#search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();if(!q){render();return}const rows=[...D.days,...D.hotels,...D.attractions,...D.dining,...D.transport];const hits=rows.filter(x=>JSON.stringify(x).toLowerCase().includes(q));$('#content').innerHTML=card('搜尋結果',hits.map(x=>`<div class="item"><strong>${esc(x.title||x.name||x.date)}</strong><div class="muted">${esc(x.detail||x.note||x.area||'')}</div></div>`).join('')||'沒有符合的資料')});
 $('#checkUpdate').onclick=async()=>{try{const n=await(await fetch('./data.json?v='+Date.now(),{cache:'no-store'})).json();alert(n.version===D.version?'目前已是最新版':'網站有新版，請重新整理')}catch(e){alert('目前無法檢查更新')}};
 init().catch(()=>$('#content').textContent='載入失敗，請重新整理');
