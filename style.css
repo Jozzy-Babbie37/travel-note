@@ -223,3 +223,22 @@ nav button.active{background:var(--sage);border-color:var(--sage)}
 footer{font-size:13px}
 @media(max-width:760px){.home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-day-list{grid-template-columns:repeat(2,minmax(0,1fr))}.home-hero{min-height:285px}.hero-copy{padding:24px}.home-tile-photo{height:135px}}
 @media(max-width:480px){main{padding:0 14px}.top{padding-left:16px;padding-right:16px}.home-hero{min-height:255px;border-radius:17px}.hero-copy{padding:20px}.hero-copy h1{font-size:30px}.hero-copy p{font-size:15px}.section-heading{align-items:flex-start;flex-direction:column}.section-heading p{font-size:13px}.home-grid{gap:10px}.home-tile-photo{height:116px;padding:9px}.home-tile-copy{padding:10px 30px 12px 11px}.home-tile-copy strong{font-size:16px}.home-tile-copy small{font-size:12px}.home-tile-arrow{right:10px;bottom:13px}.home-day-list{grid-template-columns:1fr 1fr}.restaurant-grid{grid-template-columns:1fr}.restaurant-visual.photo-visual{height:190px}.attraction-banner.photo-attraction-banner{min-height:140px}}
+/* v2.6：每日交通整合與活動圖示 */
+.day-transport{margin-top:14px;padding:14px;background:#edf1e9;border:1px solid #dce5d9;border-radius:13px}
+.day-transport h3{margin:0 0 9px;color:#425b48;font-size:17px}
+.day-transport-row{display:flex;gap:11px;align-items:flex-start;padding:10px 0;border-top:1px solid #d9e1d6}
+.day-transport-icon{font-size:25px;line-height:1.3;min-width:32px;text-align:center}
+.day-transport-row strong{font-size:15px;color:#202820}
+.day-transport-row p,.day-transport-extra p{margin:3px 0 0;font-size:14px;line-height:1.65;color:#343d35}
+.day-transport-extra{margin-top:10px;padding:12px;background:#fff;border-radius:10px;border:1px solid #e2e5dc}
+.day-transport-extra>strong{font-size:15px;color:#334b39}.day-transport-extra h4{margin:12px 0 4px;font-size:14px;color:#334b39}
+.activity-legend{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 15px}
+.activity-legend span{display:inline-flex;align-items:center;background:#edf1e9;border:1px solid #dce5d9;border-radius:18px;padding:7px 10px;color:#263329;font-size:13px;font-weight:650}
+.activity-list{margin-top:12px;padding:12px;background:#f6f6f1;border:1px solid #e7e9e1;border-radius:11px}
+.activity-list h4{margin:0 0 8px;font-size:16px;color:#263329}
+.activity-row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #e2e5dc}
+.activity-type-icon{font-size:25px;min-width:32px;text-align:center}
+.activity-copy{min-width:0}.activity-copy strong{font-size:15px;color:#202820;line-height:1.55}
+.activity-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.activity-tags span{font-size:12px;color:#263329;background:#e7eee5;border-radius:14px;padding:4px 8px}
+@media(max-width:600px){.day-transport{padding:11px}.day-transport-row p,.day-transport-extra p{font-size:14px}.activity-legend span{font-size:12px}.activity-copy strong{font-size:15px}}
