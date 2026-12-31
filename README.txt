@@ -56,3 +56,24 @@ TRAVEL NOTE v2.3 更新內容
 - Service Worker 快取版本更新為 v2.3。
 
 版本 2.4：移除餐廳及景點收藏按鈕、收藏狀態與相關程式；景點導覽名稱改為「景點資訊」。行李清單維持原有逐項勾選，不新增全選、清除或完成比例。
+
+TRAVEL NOTE v2.5｜Editorial Travel Journal
+
+本版視覺更新：
+- 首頁改為六宮格入口：住宿資訊、餐廳推薦、景點資訊、交通資訊、行李清單、旅行應變中心。
+- 首頁保留 Day 1–Day 5 行程摘要。
+- 統一鼠尾草綠、暖米白、霧灰綠、暖沙金色彩。
+- 全站字體改用微軟正黑體／Noto Sans TC 類型的無襯線字體，提升中大型螢幕及手機閱讀性。
+- 餐廳與景點改為照片優先圖卡；室內親子備案增加 Google Maps 導航按鈕。
+- 不恢復任何收藏功能；行李清單仍維持原本逐項勾選方式。
+
+圖片來源與授權：
+- 首頁與分類圖卡使用 Unsplash 圖片 CDN 的免費圖片資源（images.unsplash.com）。
+- Unsplash License：https://unsplash.com/license
+- 圖片為氛圍／料理類型示意圖，不代表每間餐廳的實際菜色或店內照片。
+- 圖片需要網路連線；若無法載入，卡片仍保留文字資訊與底色。網站本身的程式與資料仍可依既有 PWA 快取規則使用。
+
+部署：
+- 將本 ZIP 內 7 個檔案覆蓋 GitHub Pages repository 同名檔案。
+- Commit changes 後等待 GitHub Actions 綠色勾勾。
+- Service Worker cache 已更新為 travel-note-v2-5；若手機仍顯示舊版，關閉 PWA 後重新開啟，或以 Safari 重新載入網站。
