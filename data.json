@@ -1,6 +1,6 @@
 {
-  "version": "2.2",
-  "updated": "冬季版｜12–2月",
+  "version": "2.4",
+  "updated": "冬季版｜移除收藏功能",
   "tripTitle": "北海道・東京親子旅行",
   "days": [
     {
@@ -182,7 +182,6 @@
       "weekdayWeekend": "平日、週末及假日開放與場次可能不同，請查官方公告",
       "reservation": "星象儀及特別活動依官方規定",
       "family": "室內科學互動展覽；適合親子",
-      "favorite": true,
       "id": "science",
       "weeklyHours": {
         "label": "冬季（10月–4月）一般開館時間",
@@ -233,7 +232,6 @@
       "weekdayWeekend": "全年開放為原則，臨時休館或季節調整以官網為準",
       "reservation": "可先查官方購票頁；特別活動另確認",
       "family": "室內水族館；設有嬰兒照護室及館內餐飲",
-      "favorite": true,
       "id": "aoao",
       "weeklyHours": {
         "label": "冬季一般營業時間",
@@ -260,7 +258,6 @@
       "weekdayWeekend": "設施及巴士班次可能依平日、週末、假日不同",
       "reservation": "一般入園依官方公告；團體或特別活動另確認",
       "family": "雪上遊具、雪橇及親子活動依中央區當日開放公告",
-      "favorite": true,
       "id": "takino",
       "weeklyHours": {
         "label": "冬季一般開園時間",
@@ -287,7 +284,6 @@
       "weekdayWeekend": "",
       "reservation": "",
       "family": "",
-      "favorite": true,
       "id": "aqua",
       "hoursSource": "https://www.aqua-park.jp/aqua/info/"
     },
@@ -305,7 +301,6 @@
       "weekdayWeekend": "平日、週末及假日營業安排可能不同，出發前確認",
       "reservation": "體驗活動依官方規定",
       "family": "親子主題園區；室內外區域依季節及天候開放",
-      "favorite": true,
       "weeklyHours": {
         "label": "冬季一般營業時間",
         "days": [
@@ -1077,14 +1072,6 @@
       "sourceLabel": "官方店鋪資訊／菜單",
       "officialPhotoStatus": "官方店鋪頁含商品／餐點介紹；未複製圖片檔"
     }
-  ],
-  "travelNotes": [
-    "日本緊急電話：警察 110；消防／救護車 119。若使用手機，請確認可撥打當地緊急電話。",
-    "冬季北海道：準備防水防滑鞋、手套、帽子、保暖層及替換襪；雪地行走放慢速度。",
-    "交通：上車前確認方向、終點站及月台；巴士請核對路線編號與下車站，真106與直行106不可混淆。",
-    "親子出遊：隨身攜帶孩子的保暖備品、飲水、簡易點心及常用藥品；藥品請保留原包裝。",
-    "重要文件及訂房資料請放在私人密碼管理工具或離線私人檔案，不要放進公開版網站。",
-    "時刻表、票價、營業時間及雪上設施均可能變動，出發前請以官方網站及現場公告為準。"
   ],
   "packing": [
     "護照與機票（私人保管）",

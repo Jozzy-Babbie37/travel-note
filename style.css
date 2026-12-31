@@ -15,8 +15,6 @@
 .place-card{padding:14px 0;border-top:1px solid #efeee9}
 .place-card:first-of-type{border-top:0}
 .place-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-.fav-btn,.copy-btn{border:1px solid #d9dfd6;background:#f5f6f1;color:#596d5a;border-radius:18px;padding:6px 10px;font-size:12px;white-space:nowrap}
-.fav-btn.saved{background:#687c69;color:#fff;border-color:#687c69}
 .copy-btn{border-radius:8px}
 .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}
 .detail-grid>div{background:#f7f6f1;border-radius:9px;padding:9px;font-size:12px;color:#50594f}
@@ -65,7 +63,7 @@
 .restaurant-visual{height:138px;background:radial-gradient(circle at 72% 28%,#fff8e8 0 13%,transparent 14%),linear-gradient(135deg,#e8ede4,#f6efe1 55%,#e9e4d8);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;color:#526653}
 .visual-emoji{font-size:52px;line-height:1.1;filter:drop-shadow(0 3px 2px #0001)}.visual-label{font-size:9px;letter-spacing:1px;color:#7c8779;margin-top:5px}.visual-brand{position:absolute;left:9px;bottom:8px;max-width:85%;font-size:10px;color:#596b59;background:#ffffffd9;border-radius:6px;padding:3px 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .restaurant-body{padding:11px}.restaurant-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}.restaurant-title-row h4{font-size:14px;line-height:1.45;margin:0 0 5px;color:#354437}.restaurant-food{font-size:12px;line-height:1.6;color:#4e584e;margin:9px 0}.restaurant-actions{display:flex;flex-wrap:wrap;gap:4px}.restaurant-actions .btn{font-size:10px;padding:6px 8px;margin:2px 2px 2px 0}.restaurant-body .source-note{font-size:10px;line-height:1.5;margin-top:8px}
-@media(max-width:600px){.region-grid{grid-template-columns:1fr 1fr;gap:8px}.region-card{min-height:145px;padding:11px}.region-name{font-size:14px}.region-sub{font-size:10px}.restaurant-grid{grid-template-columns:1fr 1fr;gap:8px}.restaurant-visual{height:112px}.visual-emoji{font-size:43px}.restaurant-body{padding:9px}.restaurant-title-row h4{font-size:12px}.restaurant-title-row .fav-btn{font-size:10px;padding:5px 7px}.restaurant-food{font-size:11px}}
+@media(max-width:600px){.region-grid{grid-template-columns:1fr 1fr;gap:8px}.region-card{min-height:145px;padding:11px}.region-name{font-size:14px}.region-sub{font-size:10px}.restaurant-grid{grid-template-columns:1fr 1fr;gap:8px}.restaurant-visual{height:112px}.visual-emoji{font-size:43px}.restaurant-body{padding:9px}.restaurant-title-row h4{font-size:12px}.restaurant-food{font-size:11px}}
 @media(max-width:360px){.restaurant-grid{grid-template-columns:1fr}.restaurant-visual{height:130px}}
 
 
@@ -75,7 +73,6 @@
 .attraction-banner{display:flex;align-items:center;gap:11px;padding:14px;background:linear-gradient(120deg,#e8eee7,#f6f5ed);min-height:104px}
 .attraction-icon{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;border-radius:15px;background:#ffffffc9;font-size:31px;box-shadow:0 2px 8px #0000000b}
 .attraction-banner>div{flex:1;min-width:0}.attraction-banner h3{font-size:16px;line-height:1.35;margin:2px 0 5px;color:#354638}.attraction-area{font-size:10px;color:#788478;letter-spacing:.4px}
-.attraction-banner .fav-btn{align-self:flex-start;padding:6px 8px;font-size:10px}
 .attraction-content{padding:12px}.attraction-highlight{padding:10px 11px;background:#f7f6f0;border:1px solid #eeece3;border-radius:10px;margin-bottom:9px}.attraction-highlight small,.attraction-facts small,.attraction-info small,.attraction-address small,.attraction-hours>small{display:block;color:#81897d;font-size:10px;margin-bottom:4px}.attraction-highlight p{font-size:12px;line-height:1.55;margin:0;color:#4f5c50}
 .attraction-facts{display:grid;grid-template-columns:1fr 1fr;gap:7px}.attraction-facts>div{background:#f3f5ef;border:1px solid #e8ece3;border-radius:9px;padding:9px;min-width:0}.attraction-facts strong{display:block;font-size:11px;line-height:1.5;font-weight:500;color:#465548;overflow-wrap:anywhere}
 .attraction-info{padding:12px;border-radius:10px;background:#eaf2f3;border:1px solid #dce9ea;margin-bottom:9px}.attraction-info strong{display:block;font-size:15px;color:#35565b}
@@ -108,10 +105,10 @@
 .emergency-index-card b{font-size:11px;margin-top:auto;color:#687c69}
 .emergency-detail-head{margin-bottom:10px}
 .back-module{border:0;background:transparent;color:#657966;font-weight:700;padding:7px 0}
-.snow-flow{display:flex;flex-direction:column;align-items:stretch;gap:3px;margin:14px 0}
-.snow-flow-step{display:flex;align-items:center;gap:12px;border:1px solid #e5e9e1;background:#f7f8f4;border-radius:11px;padding:9px 12px;color:#506550}
+.snow-flow{display:flex;flex-direction:row;align-items:center;gap:7px;margin:14px 0;overflow-x:auto;padding:3px 1px 9px;scrollbar-width:thin}
+.snow-flow-step{display:flex;align-items:center;justify-content:center;gap:7px;flex:1 0 auto;min-width:112px;border:1px solid #e5e9e1;background:#f7f8f4;border-radius:11px;padding:10px 9px;color:#506550}
 .snow-flow-step span{font-size:23px;width:34px;text-align:center}
-.snow-flow-step strong{font-size:13px}
+.snow-flow-step strong{font-size:12px;white-space:nowrap}.snow-flow .flow-arrow{flex:0 0 auto;color:#8a9a89;font-size:19px;font-weight:700}.claim-doc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:10px 0 16px}.claim-doc-card{background:#f7f8f4;border:1px solid #e4e9e1;border-radius:11px;padding:11px}.claim-doc-card strong{font-size:13px;color:#526853}.claim-doc-card p{font-size:12px;color:#60695f;line-height:1.65;margin:5px 0 0}.packing-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.packing-list .check-item{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid #e7e8df;background:#fafaf6;border-radius:9px;font-size:13px}
 .flow-arrow{text-align:center;color:#9aa69a;font-size:17px;line-height:1.15}
 .compact-warning{font-size:12px;font-weight:650}
 .taxi-warning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
@@ -126,7 +123,7 @@
 .claim-flow-step p{font-size:11px;color:#717b70;line-height:1.5;margin:3px 0 0}
 .claim-arrow{text-align:center;color:#9aa69a;line-height:1;font-size:16px}
 .region-index{display:flex;gap:7px;overflow-x:auto;padding:4px 0 10px;margin:5px 0 8px;scrollbar-width:thin}
-@media(max-width:600px){.emergency-index-grid,.taxi-warning-grid{grid-template-columns:1fr 1fr}.emergency-index-card{min-height:120px;padding:11px}.claim-flow-step{padding:9px}}
+@media(max-width:600px){.packing-list,.claim-doc-grid{grid-template-columns:1fr 1fr}.emergency-index-grid,.taxi-warning-grid{grid-template-columns:1fr 1fr}.emergency-index-card{min-height:120px;padding:11px}.claim-flow-step{padding:9px}}
 
 /* v2.2 winter data audit + inline official Mitsui underground route map */
 .hotel-item{padding-bottom:18px}
